@@ -1,0 +1,2442 @@
+{
+  "config": {
+    "service_level": 0.95,
+    "sensitivity_service_levels": [
+      0.9,
+      0.95,
+      0.98
+    ],
+    "cycle_days": 5,
+    "order_fixed_cost_eur": 15.0,
+    "n_replicas": 50,
+    "random_seed": 2024,
+    "penalty_multipliers": [
+      0.25,
+      0.5,
+      1.0,
+      2.0
+    ]
+  },
+  "categories": {
+    "N02BE": {
+      "0.9": {
+        "atc_code": "N02BE",
+        "service_level": 0.9,
+        "lead_time_days": 2,
+        "lead_time_std_days": 0.2,
+        "n_days": 416,
+        "n_replicas": 50,
+        "policies": {
+          "estatica": {
+            "forecast": "MediaHistorica",
+            "safety_stock_units": 28.422,
+            "mean_reorder_point": 87.906,
+            "rop_coverage_pct": 83.82,
+            "fill_rate_pct": {
+              "mean": 98.758,
+              "p2_5": 98.44,
+              "p97_5": 98.804
+            },
+            "lost_units": {
+              "mean": 158.356,
+              "p2_5": 152.431,
+              "p97_5": 198.883
+            },
+            "stockout_days": {
+              "mean": 8.08,
+              "p2_5": 7.225,
+              "p97_5": 9.0
+            },
+            "avg_stock_units": {
+              "mean": 111.699,
+              "p2_5": 111.3,
+              "p97_5": 112.152
+            },
+            "n_orders": {
+              "mean": 75.0,
+              "p2_5": 75.0,
+              "p97_5": 75.0
+            },
+            "holding_cost_eur": {
+              "mean": 26.734,
+              "p2_5": 26.639,
+              "p97_5": 26.843
+            },
+            "stockout_cost_eur": {
+              "mean": 3167.116,
+              "p2_5": 3048.615,
+              "p97_5": 3977.669
+            },
+            "order_cost_eur": {
+              "mean": 1125.0,
+              "p2_5": 1125.0,
+              "p97_5": 1125.0
+            },
+            "total_cost_eur": {
+              "mean": 4318.85,
+              "p2_5": 4212.019,
+              "p97_5": 5129.197
+            }
+          },
+          "dinamica_ma7": {
+            "forecast": "MediaMovil7",
+            "safety_stock_units": 22.184,
+            "mean_reorder_point": 83.246,
+            "rop_coverage_pct": 86.71,
+            "fill_rate_pct": {
+              "mean": 99.718,
+              "p2_5": 99.334,
+              "p97_5": 99.755
+            },
+            "lost_units": {
+              "mean": 35.983,
+              "p2_5": 31.266,
+              "p97_5": 84.897
+            },
+            "stockout_days": {
+              "mean": 3.18,
+              "p2_5": 3.0,
+              "p97_5": 4.775
+            },
+            "avg_stock_units": {
+              "mean": 108.511,
+              "p2_5": 107.928,
+              "p97_5": 109.432
+            },
+            "n_orders": {
+              "mean": 74.94,
+              "p2_5": 74.0,
+              "p97_5": 75.0
+            },
+            "holding_cost_eur": {
+              "mean": 25.971,
+              "p2_5": 25.832,
+              "p97_5": 26.192
+            },
+            "stockout_cost_eur": {
+              "mean": 719.657,
+              "p2_5": 625.316,
+              "p97_5": 1697.94
+            },
+            "order_cost_eur": {
+              "mean": 1124.1,
+              "p2_5": 1110.0,
+              "p97_5": 1125.0
+            },
+            "total_cost_eur": {
+              "mean": 1869.728,
+              "p2_5": 1776.148,
+              "p97_5": 2837.207
+            },
+            "cost_saving_vs_static_eur": {
+              "mean": 2449.122,
+              "p2_5": 1841.365,
+              "p97_5": 3199.081
+            },
+            "lost_units_reduction_vs_static": {
+              "mean": 122.373,
+              "p2_5": 92.016,
+              "p97_5": 159.908
+            }
+          },
+          "dinamica_ml": {
+            "forecast": "Blending",
+            "safety_stock_units": 20.621,
+            "mean_reorder_point": 81.848,
+            "rop_coverage_pct": 88.16,
+            "fill_rate_pct": {
+              "mean": 98.999,
+              "p2_5": 98.75,
+              "p97_5": 99.025
+            },
+            "lost_units": {
+              "mean": 127.573,
+              "p2_5": 124.359,
+              "p97_5": 159.359
+            },
+            "stockout_days": {
+              "mean": 4.18,
+              "p2_5": 4.0,
+              "p97_5": 5.0
+            },
+            "avg_stock_units": {
+              "mean": 106.969,
+              "p2_5": 106.281,
+              "p97_5": 107.49
+            },
+            "n_orders": {
+              "mean": 72.94,
+              "p2_5": 72.0,
+              "p97_5": 73.0
+            },
+            "holding_cost_eur": {
+              "mean": 25.602,
+              "p2_5": 25.438,
+              "p97_5": 25.727
+            },
+            "stockout_cost_eur": {
+              "mean": 2551.47,
+              "p2_5": 2487.172,
+              "p97_5": 3187.172
+            },
+            "order_cost_eur": {
+              "mean": 1094.1,
+              "p2_5": 1080.0,
+              "p97_5": 1095.0
+            },
+            "total_cost_eur": {
+              "mean": 3671.172,
+              "p2_5": 3607.61,
+              "p97_5": 4307.64
+            },
+            "cost_saving_vs_static_eur": {
+              "mean": 647.678,
+              "p2_5": 232.566,
+              "p97_5": 1378.98
+            },
+            "lost_units_reduction_vs_static": {
+              "mean": 30.782,
+              "p2_5": 9.725,
+              "p97_5": 67.4
+            }
+          }
+        },
+        "penalty_sensitivity": {
+          "0.25": {
+            "dinamica_ma7": 613.53,
+            "dinamica_ml": 185.94
+          },
+          "0.5": {
+            "dinamica_ma7": 1225.39,
+            "dinamica_ml": 339.86
+          },
+          "1.0": {
+            "dinamica_ma7": 2449.12,
+            "dinamica_ml": 647.68
+          },
+          "2.0": {
+            "dinamica_ma7": 4896.58,
+            "dinamica_ml": 1263.32
+          }
+        }
+      },
+      "0.95": {
+        "atc_code": "N02BE",
+        "service_level": 0.95,
+        "lead_time_days": 2,
+        "lead_time_std_days": 0.2,
+        "n_days": 416,
+        "n_replicas": 50,
+        "policies": {
+          "estatica": {
+            "forecast": "MediaHistorica",
+            "safety_stock_units": 37.358,
+            "mean_reorder_point": 96.843,
+            "rop_coverage_pct": 88.89,
+            "fill_rate_pct": {
+              "mean": 99.162,
+              "p2_5": 98.853,
+              "p97_5": 99.206
+            },
+            "lost_units": {
+              "mean": 106.792,
+              "p2_5": 101.182,
+              "p97_5": 146.182
+            },
+            "stockout_days": {
+              "mean": 6.12,
+              "p2_5": 6.0,
+              "p97_5": 7.0
+            },
+            "avg_stock_units": {
+              "mean": 120.54,
+              "p2_5": 119.998,
+              "p97_5": 121.02
+            },
+            "n_orders": {
+              "mean": 75.92,
+              "p2_5": 75.0,
+              "p97_5": 76.0
+            },
+            "holding_cost_eur": {
+              "mean": 28.85,
+              "p2_5": 28.721,
+              "p97_5": 28.965
+            },
+            "stockout_cost_eur": {
+              "mean": 2135.842,
+              "p2_5": 2023.644,
+              "p97_5": 2923.644
+            },
+            "order_cost_eur": {
+              "mean": 1138.8,
+              "p2_5": 1125.0,
+              "p97_5": 1140.0
+            },
+            "total_cost_eur": {
+              "mean": 3303.492,
+              "p2_5": 3192.405,
+              "p97_5": 4077.428
+            }
+          },
+          "dinamica_ma7": {
+            "forecast": "MediaMovil7",
+            "safety_stock_units": 30.232,
+            "mean_reorder_point": 91.295,
+            "rop_coverage_pct": 93.0,
+            "fill_rate_pct": {
+              "mean": 99.865,
+              "p2_5": 99.729,
+              "p97_5": 99.888
+            },
+            "lost_units": {
+              "mean": 17.179,
+              "p2_5": 14.218,
+              "p97_5": 34.485
+            },
+            "stockout_days": {
+              "mean": 1.12,
+              "p2_5": 1.0,
+              "p97_5": 2.0
+            },
+            "avg_stock_units": {
+              "mean": 116.331,
+              "p2_5": 115.784,
+              "p97_5": 117.041
+            },
+            "n_orders": {
+              "mean": 74.96,
+              "p2_5": 74.225,
+              "p97_5": 75.0
+            },
+            "holding_cost_eur": {
+              "mean": 27.843,
+              "p2_5": 27.712,
+              "p97_5": 28.013
+            },
+            "stockout_cost_eur": {
+              "mean": 343.584,
+              "p2_5": 284.353,
+              "p97_5": 689.695
+            },
+            "order_cost_eur": {
+              "mean": 1124.4,
+              "p2_5": 1113.375,
+              "p97_5": 1125.0
+            },
+            "total_cost_eur": {
+              "mean": 1495.826,
+              "p2_5": 1437.065,
+              "p97_5": 1842.532
+            },
+            "cost_saving_vs_static_eur": {
+              "mean": 1807.666,
+              "p2_5": 1353.9,
+              "p97_5": 2638.288
+            },
+            "lost_units_reduction_vs_static": {
+              "mean": 89.613,
+              "p2_5": 66.9,
+              "p97_5": 131.87
+            }
+          },
+          "dinamica_ml": {
+            "forecast": "Blending",
+            "safety_stock_units": 25.696,
+            "mean_reorder_point": 86.922,
+            "rop_coverage_pct": 92.27,
+            "fill_rate_pct": {
+              "mean": 99.173,
+              "p2_5": 98.919,
+              "p97_5": 99.194
+            },
+            "lost_units": {
+              "mean": 105.463,
+              "p2_5": 102.752,
+              "p97_5": 137.752
+            },
+            "stockout_days": {
+              "mean": 3.14,
+              "p2_5": 3.0,
+              "p97_5": 4.0
+            },
+            "avg_stock_units": {
+              "mean": 111.85,
+              "p2_5": 111.207,
+              "p97_5": 112.354
+            },
+            "n_orders": {
+              "mean": 72.94,
+              "p2_5": 72.0,
+              "p97_5": 73.0
+            },
+            "holding_cost_eur": {
+              "mean": 26.77,
+              "p2_5": 26.617,
+              "p97_5": 26.891
+            },
+            "stockout_cost_eur": {
+              "mean": 2109.263,
+              "p2_5": 2055.044,
+              "p97_5": 2755.044
+            },
+            "order_cost_eur": {
+              "mean": 1094.1,
+              "p2_5": 1080.0,
+              "p97_5": 1095.0
+            },
+            "total_cost_eur": {
+              "mean": 3230.133,
+              "p2_5": 3176.643,
+              "p97_5": 3876.822
+            },
+            "cost_saving_vs_static_eur": {
+              "mean": 73.36,
+              "p2_5": -123.276,
+              "p97_5": 888.637
+            },
+            "lost_units_reduction_vs_static": {
+              "mean": 1.329,
+              "p2_5": -9.108,
+              "p97_5": 42.828
+            }
+          }
+        },
+        "penalty_sensitivity": {
+          "0.25": {
+            "dinamica_ma7": 463.47,
+            "dinamica_ml": 53.42
+          },
+          "0.5": {
+            "dinamica_ma7": 911.54,
+            "dinamica_ml": 60.07
+          },
+          "1.0": {
+            "dinamica_ma7": 1807.67,
+            "dinamica_ml": 73.36
+          },
+          "2.0": {
+            "dinamica_ma7": 3599.92,
+            "dinamica_ml": 99.94
+          }
+        }
+      },
+      "0.98": {
+        "atc_code": "N02BE",
+        "service_level": 0.98,
+        "lead_time_days": 2,
+        "lead_time_std_days": 0.2,
+        "n_days": 416,
+        "n_replicas": 50,
+        "policies": {
+          "estatica": {
+            "forecast": "MediaHistorica",
+            "safety_stock_units": 55.65,
+            "mean_reorder_point": 115.134,
+            "rop_coverage_pct": 96.14,
+            "fill_rate_pct": {
+              "mean": 99.635,
+              "p2_5": 99.339,
+              "p97_5": 99.66
+            },
+            "lost_units": {
+              "mean": 46.548,
+              "p2_5": 43.364,
+              "p97_5": 84.211
+            },
+            "stockout_days": {
+              "mean": 3.08,
+              "p2_5": 3.0,
+              "p97_5": 4.0
+            },
+            "avg_stock_units": {
+              "mean": 138.185,
+              "p2_5": 137.595,
+              "p97_5": 138.667
+            },
+            "n_orders": {
+              "mean": 75.98,
+              "p2_5": 76.0,
+              "p97_5": 76.0
+            },
+            "holding_cost_eur": {
+              "mean": 33.073,
+              "p2_5": 32.932,
+              "p97_5": 33.189
+            },
+            "stockout_cost_eur": {
+              "mean": 930.957,
+              "p2_5": 867.273,
+              "p97_5": 1684.228
+            },
+            "order_cost_eur": {
+              "mean": 1139.7,
+              "p2_5": 1140.0,
+              "p97_5": 1140.0
+            },
+            "total_cost_eur": {
+              "mean": 2103.73,
+              "p2_5": 2040.259,
+              "p97_5": 2845.565
+            }
+          },
+          "dinamica_ma7": {
+            "forecast": "MediaMovil7",
+            "safety_stock_units": 34.595,
+            "mean_reorder_point": 95.657,
+            "rop_coverage_pct": 94.2,
+            "fill_rate_pct": {
+              "mean": 99.903,
+              "p2_5": 99.771,
+              "p97_5": 99.923
+            },
+            "lost_units": {
+              "mean": 12.381,
+              "p2_5": 9.855,
+              "p97_5": 29.141
+            },
+            "stockout_days": {
+              "mean": 1.12,
+              "p2_5": 1.0,
+              "p97_5": 2.0
+            },
+            "avg_stock_units": {
+              "mean": 120.897,
+              "p2_5": 120.362,
+              "p97_5": 121.618
+            },
+            "n_orders": {
+              "mean": 74.98,
+              "p2_5": 75.0,
+              "p97_5": 75.0
+            },
+            "holding_cost_eur": {
+              "mean": 28.936,
+              "p2_5": 28.808,
+              "p97_5": 29.108
+            },
+            "stockout_cost_eur": {
+              "mean": 247.614,
+              "p2_5": 197.109,
+              "p97_5": 582.821
+            },
+            "order_cost_eur": {
+              "mean": 1124.7,
+              "p2_5": 1125.0,
+              "p97_5": 1125.0
+            },
+            "total_cost_eur": {
+              "mean": 1401.25,
+              "p2_5": 1350.916,
+              "p97_5": 1736.754
+            },
+            "cost_saving_vs_static_eur": {
+              "mean": 702.48,
+              "p2_5": 307.531,
+              "p97_5": 1293.354
+            },
+            "lost_units_reduction_vs_static": {
+              "mean": 34.167,
+              "p2_5": 14.425,
+              "p97_5": 63.71
+            }
+          },
+          "dinamica_ml": {
+            "forecast": "Blending",
+            "safety_stock_units": 31.669,
+            "mean_reorder_point": 92.896,
+            "rop_coverage_pct": 94.93,
+            "fill_rate_pct": {
+              "mean": 99.315,
+              "p2_5": 99.06,
+              "p97_5": 99.335
+            },
+            "lost_units": {
+              "mean": 87.286,
+              "p2_5": 84.831,
+              "p97_5": 119.831
+            },
+            "stockout_days": {
+              "mean": 3.08,
+              "p2_5": 3.0,
+              "p97_5": 4.0
+            },
+            "avg_stock_units": {
+              "mean": 117.799,
+              "p2_5": 117.129,
+              "p97_5": 118.352
+            },
+            "n_orders": {
+              "mean": 72.94,
+              "p2_5": 72.0,
+              "p97_5": 73.0
+            },
+            "holding_cost_eur": {
+              "mean": 28.194,
+              "p2_5": 28.034,
+              "p97_5": 28.327
+            },
+            "stockout_cost_eur": {
+              "mean": 1745.729,
+              "p2_5": 1696.625,
+              "p97_5": 2396.625
+            },
+            "order_cost_eur": {
+              "mean": 1094.1,
+              "p2_5": 1080.0,
+              "p97_5": 1095.0
+            },
+            "total_cost_eur": {
+              "mean": 2868.023,
+              "p2_5": 2819.646,
+              "p97_5": 3519.824
+            },
+            "cost_saving_vs_static_eur": {
+              "mean": -764.293,
+              "p2_5": -1124.764,
+              "p97_5": -344.912
+            },
+            "lost_units_reduction_vs_static": {
+              "mean": -40.739,
+              "p2_5": -58.735,
+              "p97_5": -20.325
+            }
+          }
+        },
+        "penalty_sensitivity": {
+          "0.25": {
+            "dinamica_ma7": 189.97,
+            "dinamica_ml": -153.21
+          },
+          "0.5": {
+            "dinamica_ma7": 360.81,
+            "dinamica_ml": -356.91
+          },
+          "1.0": {
+            "dinamica_ma7": 702.48,
+            "dinamica_ml": -764.29
+          },
+          "2.0": {
+            "dinamica_ma7": 1385.82,
+            "dinamica_ml": -1579.06
+          }
+        }
+      }
+    },
+    "M01AE": {
+      "0.9": {
+        "atc_code": "M01AE",
+        "service_level": 0.9,
+        "lead_time_days": 2,
+        "lead_time_std_days": 0.3,
+        "n_days": 416,
+        "n_replicas": 50,
+        "policies": {
+          "estatica": {
+            "forecast": "MediaHistorica",
+            "safety_stock_units": 3.93,
+            "mean_reorder_point": 11.77,
+            "rop_coverage_pct": 89.37,
+            "fill_rate_pct": {
+              "mean": 98.422,
+              "p2_5": 97.785,
+              "p97_5": 99.238
+            },
+            "lost_units": {
+              "mean": 25.154,
+              "p2_5": 12.15,
+              "p97_5": 35.32
+            },
+            "stockout_days": {
+              "mean": 6.88,
+              "p2_5": 5.0,
+              "p97_5": 9.0
+            },
+            "avg_stock_units": {
+              "mean": 15.543,
+              "p2_5": 15.21,
+              "p97_5": 15.828
+            },
+            "n_orders": {
+              "mean": 70.36,
+              "p2_5": 70.0,
+              "p97_5": 71.0
+            },
+            "holding_cost_eur": {
+              "mean": 6.803,
+              "p2_5": 6.657,
+              "p97_5": 6.927
+            },
+            "stockout_cost_eur": {
+              "mean": 452.769,
+              "p2_5": 218.696,
+              "p97_5": 635.758
+            },
+            "order_cost_eur": {
+              "mean": 1055.4,
+              "p2_5": 1050.0,
+              "p97_5": 1065.0
+            },
+            "total_cost_eur": {
+              "mean": 1514.971,
+              "p2_5": 1290.477,
+              "p97_5": 1692.563
+            }
+          },
+          "dinamica_ma7": {
+            "forecast": "MediaMovil7",
+            "safety_stock_units": 4.525,
+            "mean_reorder_point": 12.176,
+            "rop_coverage_pct": 90.82,
+            "fill_rate_pct": {
+              "mean": 99.29,
+              "p2_5": 98.795,
+              "p97_5": 99.518
+            },
+            "lost_units": {
+              "mean": 11.321,
+              "p2_5": 7.689,
+              "p97_5": 19.216
+            },
+            "stockout_days": {
+              "mean": 5.98,
+              "p2_5": 4.0,
+              "p97_5": 9.0
+            },
+            "avg_stock_units": {
+              "mean": 16.048,
+              "p2_5": 15.648,
+              "p97_5": 16.35
+            },
+            "n_orders": {
+              "mean": 69.76,
+              "p2_5": 69.0,
+              "p97_5": 70.0
+            },
+            "holding_cost_eur": {
+              "mean": 7.023,
+              "p2_5": 6.848,
+              "p97_5": 7.156
+            },
+            "stockout_cost_eur": {
+              "mean": 203.782,
+              "p2_5": 138.401,
+              "p97_5": 345.881
+            },
+            "order_cost_eur": {
+              "mean": 1046.4,
+              "p2_5": 1035.0,
+              "p97_5": 1050.0
+            },
+            "total_cost_eur": {
+              "mean": 1257.206,
+              "p2_5": 1195.461,
+              "p97_5": 1397.484
+            },
+            "cost_saving_vs_static_eur": {
+              "mean": 257.766,
+              "p2_5": 49.81,
+              "p97_5": 378.224
+            },
+            "lost_units_reduction_vs_static": {
+              "mean": 13.833,
+              "p2_5": 1.952,
+              "p97_5": 21.004
+            }
+          },
+          "dinamica_ml": {
+            "forecast": "Blending",
+            "safety_stock_units": 3.638,
+            "mean_reorder_point": 11.44,
+            "rop_coverage_pct": 88.16,
+            "fill_rate_pct": {
+              "mean": 98.26,
+              "p2_5": 97.765,
+              "p97_5": 98.754
+            },
+            "lost_units": {
+              "mean": 27.746,
+              "p2_5": 19.872,
+              "p97_5": 35.63
+            },
+            "stockout_days": {
+              "mean": 9.44,
+              "p2_5": 7.0,
+              "p97_5": 12.0
+            },
+            "avg_stock_units": {
+              "mean": 15.035,
+              "p2_5": 14.83,
+              "p97_5": 15.299
+            },
+            "n_orders": {
+              "mean": 69.0,
+              "p2_5": 69.0,
+              "p97_5": 69.0
+            },
+            "holding_cost_eur": {
+              "mean": 6.58,
+              "p2_5": 6.49,
+              "p97_5": 6.696
+            },
+            "stockout_cost_eur": {
+              "mean": 499.428,
+              "p2_5": 357.705,
+              "p97_5": 641.335
+            },
+            "order_cost_eur": {
+              "mean": 1035.0,
+              "p2_5": 1035.0,
+              "p97_5": 1035.0
+            },
+            "total_cost_eur": {
+              "mean": 1541.008,
+              "p2_5": 1399.314,
+              "p97_5": 1682.87
+            },
+            "cost_saving_vs_static_eur": {
+              "mean": -26.037,
+              "p2_5": -214.234,
+              "p97_5": 106.005
+            },
+            "lost_units_reduction_vs_static": {
+              "mean": -2.592,
+              "p2_5": -13.583,
+              "p97_5": 5.009
+            }
+          }
+        },
+        "penalty_sensitivity": {
+          "0.25": {
+            "dinamica_ma7": 71.03,
+            "dinamica_ml": 8.96
+          },
+          "0.5": {
+            "dinamica_ma7": 133.27,
+            "dinamica_ml": -2.71
+          },
+          "1.0": {
+            "dinamica_ma7": 257.77,
+            "dinamica_ml": -26.04
+          },
+          "2.0": {
+            "dinamica_ma7": 506.75,
+            "dinamica_ml": -72.7
+          }
+        }
+      },
+      "0.95": {
+        "atc_code": "M01AE",
+        "service_level": 0.95,
+        "lead_time_days": 2,
+        "lead_time_std_days": 0.3,
+        "n_days": 416,
+        "n_replicas": 50,
+        "policies": {
+          "estatica": {
+            "forecast": "MediaHistorica",
+            "safety_stock_units": 5.045,
+            "mean_reorder_point": 12.885,
+            "rop_coverage_pct": 91.3,
+            "fill_rate_pct": {
+              "mean": 98.777,
+              "p2_5": 98.112,
+              "p97_5": 99.732
+            },
+            "lost_units": {
+              "mean": 19.503,
+              "p2_5": 4.273,
+              "p97_5": 30.1
+            },
+            "stockout_days": {
+              "mean": 5.46,
+              "p2_5": 4.0,
+              "p97_5": 8.775
+            },
+            "avg_stock_units": {
+              "mean": 16.667,
+              "p2_5": 16.249,
+              "p97_5": 17.037
+            },
+            "n_orders": {
+              "mean": 71.12,
+              "p2_5": 70.225,
+              "p97_5": 72.0
+            },
+            "holding_cost_eur": {
+              "mean": 7.295,
+              "p2_5": 7.111,
+              "p97_5": 7.456
+            },
+            "stockout_cost_eur": {
+              "mean": 351.052,
+              "p2_5": 76.912,
+              "p97_5": 541.796
+            },
+            "order_cost_eur": {
+              "mean": 1066.8,
+              "p2_5": 1053.375,
+              "p97_5": 1080.0
+            },
+            "total_cost_eur": {
+              "mean": 1425.146,
+              "p2_5": 1164.259,
+              "p97_5": 1610.709
+            }
+          },
+          "dinamica_ma7": {
+            "forecast": "MediaMovil7",
+            "safety_stock_units": 5.997,
+            "mean_reorder_point": 13.648,
+            "rop_coverage_pct": 95.65,
+            "fill_rate_pct": {
+              "mean": 99.697,
+              "p2_5": 99.272,
+              "p97_5": 99.842
+            },
+            "lost_units": {
+              "mean": 4.826,
+              "p2_5": 2.514,
+              "p97_5": 11.611
+            },
+            "stockout_days": {
+              "mean": 2.92,
+              "p2_5": 2.0,
+              "p97_5": 5.0
+            },
+            "avg_stock_units": {
+              "mean": 17.456,
+              "p2_5": 17.071,
+              "p97_5": 17.703
+            },
+            "n_orders": {
+              "mean": 70.74,
+              "p2_5": 69.225,
+              "p97_5": 71.0
+            },
+            "holding_cost_eur": {
+              "mean": 7.64,
+              "p2_5": 7.471,
+              "p97_5": 7.748
+            },
+            "stockout_cost_eur": {
+              "mean": 86.869,
+              "p2_5": 45.26,
+              "p97_5": 208.99
+            },
+            "order_cost_eur": {
+              "mean": 1061.1,
+              "p2_5": 1038.375,
+              "p97_5": 1065.0
+            },
+            "total_cost_eur": {
+              "mean": 1155.609,
+              "p2_5": 1117.811,
+              "p97_5": 1269.944
+            },
+            "cost_saving_vs_static_eur": {
+              "mean": 269.537,
+              "p2_5": 35.062,
+              "p97_5": 391.064
+            },
+            "lost_units_reduction_vs_static": {
+              "mean": 14.677,
+              "p2_5": 1.136,
+              "p97_5": 20.548
+            }
+          },
+          "dinamica_ml": {
+            "forecast": "Blending",
+            "safety_stock_units": 5.155,
+            "mean_reorder_point": 12.957,
+            "rop_coverage_pct": 93.72,
+            "fill_rate_pct": {
+              "mean": 98.826,
+              "p2_5": 98.377,
+              "p97_5": 99.3
+            },
+            "lost_units": {
+              "mean": 18.721,
+              "p2_5": 11.163,
+              "p97_5": 25.878
+            },
+            "stockout_days": {
+              "mean": 7.54,
+              "p2_5": 5.225,
+              "p97_5": 9.775
+            },
+            "avg_stock_units": {
+              "mean": 16.442,
+              "p2_5": 16.232,
+              "p97_5": 16.707
+            },
+            "n_orders": {
+              "mean": 69.04,
+              "p2_5": 69.0,
+              "p97_5": 69.775
+            },
+            "holding_cost_eur": {
+              "mean": 7.196,
+              "p2_5": 7.104,
+              "p97_5": 7.312
+            },
+            "stockout_cost_eur": {
+              "mean": 336.977,
+              "p2_5": 200.927,
+              "p97_5": 465.809
+            },
+            "order_cost_eur": {
+              "mean": 1035.6,
+              "p2_5": 1035.0,
+              "p97_5": 1046.625
+            },
+            "total_cost_eur": {
+              "mean": 1379.773,
+              "p2_5": 1243.154,
+              "p97_5": 1508.073
+            },
+            "cost_saving_vs_static_eur": {
+              "mean": 45.373,
+              "p2_5": -142.527,
+              "p97_5": 199.434
+            },
+            "lost_units_reduction_vs_static": {
+              "mean": 0.782,
+              "p2_5": -9.908,
+              "p97_5": 9.414
+            }
+          }
+        },
+        "penalty_sensitivity": {
+          "0.25": {
+            "dinamica_ma7": 71.4,
+            "dinamica_ml": 34.82
+          },
+          "0.5": {
+            "dinamica_ma7": 137.45,
+            "dinamica_ml": 38.34
+          },
+          "1.0": {
+            "dinamica_ma7": 269.54,
+            "dinamica_ml": 45.37
+          },
+          "2.0": {
+            "dinamica_ma7": 533.72,
+            "dinamica_ml": 59.45
+          }
+        }
+      },
+      "0.98": {
+        "atc_code": "M01AE",
+        "service_level": 0.98,
+        "lead_time_days": 2,
+        "lead_time_std_days": 0.3,
+        "n_days": 416,
+        "n_replicas": 50,
+        "policies": {
+          "estatica": {
+            "forecast": "MediaHistorica",
+            "safety_stock_units": 6.171,
+            "mean_reorder_point": 14.011,
+            "rop_coverage_pct": 93.72,
+            "fill_rate_pct": {
+              "mean": 99.007,
+              "p2_5": 98.551,
+              "p97_5": 99.927
+            },
+            "lost_units": {
+              "mean": 15.829,
+              "p2_5": 1.164,
+              "p97_5": 23.096
+            },
+            "stockout_days": {
+              "mean": 2.64,
+              "p2_5": 1.225,
+              "p97_5": 5.0
+            },
+            "avg_stock_units": {
+              "mean": 17.755,
+              "p2_5": 17.335,
+              "p97_5": 18.124
+            },
+            "n_orders": {
+              "mean": 71.14,
+              "p2_5": 71.0,
+              "p97_5": 72.0
+            },
+            "holding_cost_eur": {
+              "mean": 7.771,
+              "p2_5": 7.587,
+              "p97_5": 7.932
+            },
+            "stockout_cost_eur": {
+              "mean": 284.92,
+              "p2_5": 20.952,
+              "p97_5": 415.729
+            },
+            "order_cost_eur": {
+              "mean": 1067.1,
+              "p2_5": 1065.0,
+              "p97_5": 1080.0
+            },
+            "total_cost_eur": {
+              "mean": 1359.791,
+              "p2_5": 1108.793,
+              "p97_5": 1488.513
+            }
+          },
+          "dinamica_ma7": {
+            "forecast": "MediaMovil7",
+            "safety_stock_units": 6.974,
+            "mean_reorder_point": 14.626,
+            "rop_coverage_pct": 97.34,
+            "fill_rate_pct": {
+              "mean": 99.819,
+              "p2_5": 99.514,
+              "p97_5": 99.923
+            },
+            "lost_units": {
+              "mean": 2.886,
+              "p2_5": 1.229,
+              "p97_5": 7.742
+            },
+            "stockout_days": {
+              "mean": 1.56,
+              "p2_5": 1.0,
+              "p97_5": 3.0
+            },
+            "avg_stock_units": {
+              "mean": 18.428,
+              "p2_5": 18.041,
+              "p97_5": 18.676
+            },
+            "n_orders": {
+              "mean": 70.84,
+              "p2_5": 70.0,
+              "p97_5": 71.0
+            },
+            "holding_cost_eur": {
+              "mean": 8.065,
+              "p2_5": 7.896,
+              "p97_5": 8.174
+            },
+            "stockout_cost_eur": {
+              "mean": 51.951,
+              "p2_5": 22.114,
+              "p97_5": 139.357
+            },
+            "order_cost_eur": {
+              "mean": 1062.6,
+              "p2_5": 1050.0,
+              "p97_5": 1065.0
+            },
+            "total_cost_eur": {
+              "mean": 1122.616,
+              "p2_5": 1095.089,
+              "p97_5": 1210.749
+            },
+            "cost_saving_vs_static_eur": {
+              "mean": 237.175,
+              "p2_5": 13.516,
+              "p97_5": 343.871
+            },
+            "lost_units_reduction_vs_static": {
+              "mean": 12.943,
+              "p2_5": -0.065,
+              "p97_5": 18.659
+            }
+          },
+          "dinamica_ml": {
+            "forecast": "Blending",
+            "safety_stock_units": 5.91,
+            "mean_reorder_point": 13.712,
+            "rop_coverage_pct": 94.69,
+            "fill_rate_pct": {
+              "mean": 99.078,
+              "p2_5": 98.634,
+              "p97_5": 99.511
+            },
+            "lost_units": {
+              "mean": 14.693,
+              "p2_5": 7.795,
+              "p97_5": 21.78
+            },
+            "stockout_days": {
+              "mean": 5.46,
+              "p2_5": 3.225,
+              "p97_5": 7.0
+            },
+            "avg_stock_units": {
+              "mean": 17.102,
+              "p2_5": 16.825,
+              "p97_5": 17.385
+            },
+            "n_orders": {
+              "mean": 69.9,
+              "p2_5": 69.0,
+              "p97_5": 70.0
+            },
+            "holding_cost_eur": {
+              "mean": 7.485,
+              "p2_5": 7.363,
+              "p97_5": 7.609
+            },
+            "stockout_cost_eur": {
+              "mean": 264.478,
+              "p2_5": 140.305,
+              "p97_5": 392.035
+            },
+            "order_cost_eur": {
+              "mean": 1048.5,
+              "p2_5": 1035.0,
+              "p97_5": 1050.0
+            },
+            "total_cost_eur": {
+              "mean": 1320.463,
+              "p2_5": 1197.794,
+              "p97_5": 1446.017
+            },
+            "cost_saving_vs_static_eur": {
+              "mean": 39.328,
+              "p2_5": -118.522,
+              "p97_5": 112.526
+            },
+            "lost_units_reduction_vs_static": {
+              "mean": 1.136,
+              "p2_5": -7.745,
+              "p97_5": 5.404
+            }
+          }
+        },
+        "penalty_sensitivity": {
+          "0.25": {
+            "dinamica_ma7": 62.45,
+            "dinamica_ml": 24.0
+          },
+          "0.5": {
+            "dinamica_ma7": 120.69,
+            "dinamica_ml": 29.11
+          },
+          "1.0": {
+            "dinamica_ma7": 237.18,
+            "dinamica_ml": 39.33
+          },
+          "2.0": {
+            "dinamica_ma7": 470.15,
+            "dinamica_ml": 59.77
+          }
+        }
+      }
+    },
+    "R03": {
+      "0.9": {
+        "atc_code": "R03",
+        "service_level": 0.9,
+        "lead_time_days": 3,
+        "lead_time_std_days": 0.5,
+        "n_days": 416,
+        "n_replicas": 50,
+        "policies": {
+          "estatica": {
+            "forecast": "MediaHistorica",
+            "safety_stock_units": 21.822,
+            "mean_reorder_point": 36.701,
+            "rop_coverage_pct": 79.9,
+            "fill_rate_pct": {
+              "mean": 94.132,
+              "p2_5": 92.878,
+              "p97_5": 95.727
+            },
+            "lost_units": {
+              "mean": 191.163,
+              "p2_5": 139.19,
+              "p97_5": 232.003
+            },
+            "stockout_days": {
+              "mean": 23.8,
+              "p2_5": 19.225,
+              "p97_5": 28.0
+            },
+            "avg_stock_units": {
+              "mean": 30.211,
+              "p2_5": 29.713,
+              "p97_5": 30.823
+            },
+            "n_orders": {
+              "mean": 95.28,
+              "p2_5": 93.225,
+              "p97_5": 97.775
+            },
+            "holding_cost_eur": {
+              "mean": 43.384,
+              "p2_5": 42.669,
+              "p97_5": 44.263
+            },
+            "stockout_cost_eur": {
+              "mean": 9558.133,
+              "p2_5": 6959.51,
+              "p97_5": 11600.145
+            },
+            "order_cost_eur": {
+              "mean": 1429.2,
+              "p2_5": 1398.375,
+              "p97_5": 1466.625
+            },
+            "total_cost_eur": {
+              "mean": 11030.717,
+              "p2_5": 8454.608,
+              "p97_5": 13065.782
+            }
+          },
+          "dinamica_ma7": {
+            "forecast": "MediaMovil7",
+            "safety_stock_units": 15.971,
+            "mean_reorder_point": 39.553,
+            "rop_coverage_pct": 85.23,
+            "fill_rate_pct": {
+              "mean": 96.444,
+              "p2_5": 95.22,
+              "p97_5": 97.504
+            },
+            "lost_units": {
+              "mean": 115.838,
+              "p2_5": 81.299,
+              "p97_5": 155.704
+            },
+            "stockout_days": {
+              "mean": 12.64,
+              "p2_5": 10.225,
+              "p97_5": 15.0
+            },
+            "avg_stock_units": {
+              "mean": 46.881,
+              "p2_5": 45.266,
+              "p97_5": 48.538
+            },
+            "n_orders": {
+              "mean": 54.24,
+              "p2_5": 54.0,
+              "p97_5": 55.0
+            },
+            "holding_cost_eur": {
+              "mean": 67.324,
+              "p2_5": 65.004,
+              "p97_5": 69.704
+            },
+            "stockout_cost_eur": {
+              "mean": 5791.894,
+              "p2_5": 4064.973,
+              "p97_5": 7785.223
+            },
+            "order_cost_eur": {
+              "mean": 813.6,
+              "p2_5": 810.0,
+              "p97_5": 825.0
+            },
+            "total_cost_eur": {
+              "mean": 6672.818,
+              "p2_5": 4945.895,
+              "p97_5": 8661.857
+            },
+            "cost_saving_vs_static_eur": {
+              "mean": 4357.899,
+              "p2_5": 1492.954,
+              "p97_5": 6703.582
+            },
+            "lost_units_reduction_vs_static": {
+              "mean": 75.325,
+              "p2_5": 17.746,
+              "p97_5": 122.789
+            }
+          },
+          "dinamica_ml": {
+            "forecast": "Blending",
+            "safety_stock_units": 16.151,
+            "mean_reorder_point": 32.746,
+            "rop_coverage_pct": 75.3,
+            "fill_rate_pct": {
+              "mean": 91.455,
+              "p2_5": 90.12,
+              "p97_5": 92.667
+            },
+            "lost_units": {
+              "mean": 278.369,
+              "p2_5": 238.874,
+              "p97_5": 321.867
+            },
+            "stockout_days": {
+              "mean": 30.72,
+              "p2_5": 24.225,
+              "p97_5": 36.775
+            },
+            "avg_stock_units": {
+              "mean": 28.261,
+              "p2_5": 27.539,
+              "p97_5": 29.105
+            },
+            "n_orders": {
+              "mean": 81.54,
+              "p2_5": 79.0,
+              "p97_5": 83.0
+            },
+            "holding_cost_eur": {
+              "mean": 40.584,
+              "p2_5": 39.547,
+              "p97_5": 41.796
+            },
+            "stockout_cost_eur": {
+              "mean": 13918.461,
+              "p2_5": 11943.704,
+              "p97_5": 16093.367
+            },
+            "order_cost_eur": {
+              "mean": 1223.1,
+              "p2_5": 1185.0,
+              "p97_5": 1245.0
+            },
+            "total_cost_eur": {
+              "mean": 15182.146,
+              "p2_5": 13221.361,
+              "p97_5": 17330.185
+            },
+            "cost_saving_vs_static_eur": {
+              "mean": -4151.428,
+              "p2_5": -7142.291,
+              "p97_5": -922.05
+            },
+            "lost_units_reduction_vs_static": {
+              "mean": -87.207,
+              "p2_5": -147.487,
+              "p97_5": -22.396
+            }
+          }
+        },
+        "penalty_sensitivity": {
+          "0.25": {
+            "dinamica_ma7": 1533.22,
+            "dinamica_ml": -881.18
+          },
+          "0.5": {
+            "dinamica_ma7": 2474.78,
+            "dinamica_ml": -1971.26
+          },
+          "1.0": {
+            "dinamica_ma7": 4357.9,
+            "dinamica_ml": -4151.43
+          },
+          "2.0": {
+            "dinamica_ma7": 8124.14,
+            "dinamica_ml": -8511.76
+          }
+        }
+      },
+      "0.95": {
+        "atc_code": "R03",
+        "service_level": 0.95,
+        "lead_time_days": 3,
+        "lead_time_std_days": 0.5,
+        "n_days": 416,
+        "n_replicas": 50,
+        "policies": {
+          "estatica": {
+            "forecast": "MediaHistorica",
+            "safety_stock_units": 26.972,
+            "mean_reorder_point": 41.851,
+            "rop_coverage_pct": 84.99,
+            "fill_rate_pct": {
+              "mean": 96.314,
+              "p2_5": 94.781,
+              "p97_5": 97.824
+            },
+            "lost_units": {
+              "mean": 120.087,
+              "p2_5": 70.891,
+              "p97_5": 170.02
+            },
+            "stockout_days": {
+              "mean": 15.54,
+              "p2_5": 12.0,
+              "p97_5": 19.0
+            },
+            "avg_stock_units": {
+              "mean": 34.916,
+              "p2_5": 34.311,
+              "p97_5": 35.605
+            },
+            "n_orders": {
+              "mean": 95.96,
+              "p2_5": 94.225,
+              "p97_5": 98.0
+            },
+            "holding_cost_eur": {
+              "mean": 50.142,
+              "p2_5": 49.273,
+              "p97_5": 51.131
+            },
+            "stockout_cost_eur": {
+              "mean": 6004.345,
+              "p2_5": 3544.54,
+              "p97_5": 8500.979
+            },
+            "order_cost_eur": {
+              "mean": 1439.4,
+              "p2_5": 1413.375,
+              "p97_5": 1470.0
+            },
+            "total_cost_eur": {
+              "mean": 7493.887,
+              "p2_5": 5052.8,
+              "p97_5": 9978.805
+            }
+          },
+          "dinamica_ma7": {
+            "forecast": "MediaMovil7",
+            "safety_stock_units": 22.1,
+            "mean_reorder_point": 45.682,
+            "rop_coverage_pct": 90.8,
+            "fill_rate_pct": {
+              "mean": 97.513,
+              "p2_5": 96.09,
+              "p97_5": 98.274
+            },
+            "lost_units": {
+              "mean": 81.021,
+              "p2_5": 56.213,
+              "p97_5": 127.391
+            },
+            "stockout_days": {
+              "mean": 8.16,
+              "p2_5": 6.0,
+              "p97_5": 11.0
+            },
+            "avg_stock_units": {
+              "mean": 52.048,
+              "p2_5": 50.83,
+              "p97_5": 53.051
+            },
+            "n_orders": {
+              "mean": 55.7,
+              "p2_5": 55.0,
+              "p97_5": 57.0
+            },
+            "holding_cost_eur": {
+              "mean": 74.744,
+              "p2_5": 72.995,
+              "p97_5": 76.185
+            },
+            "stockout_cost_eur": {
+              "mean": 4051.037,
+              "p2_5": 2810.651,
+              "p97_5": 6369.526
+            },
+            "order_cost_eur": {
+              "mean": 835.5,
+              "p2_5": 825.0,
+              "p97_5": 855.0
+            },
+            "total_cost_eur": {
+              "mean": 4961.281,
+              "p2_5": 3726.279,
+              "p97_5": 7265.115
+            },
+            "cost_saving_vs_static_eur": {
+              "mean": 2532.606,
+              "p2_5": -468.637,
+              "p97_5": 4820.174
+            },
+            "lost_units_reduction_vs_static": {
+              "mean": 39.066,
+              "p2_5": -21.135,
+              "p97_5": 84.734
+            }
+          },
+          "dinamica_ml": {
+            "forecast": "Blending",
+            "safety_stock_units": 20.754,
+            "mean_reorder_point": 37.349,
+            "rop_coverage_pct": 82.32,
+            "fill_rate_pct": {
+              "mean": 93.913,
+              "p2_5": 92.493,
+              "p97_5": 95.298
+            },
+            "lost_units": {
+              "mean": 198.311,
+              "p2_5": 153.172,
+              "p97_5": 244.545
+            },
+            "stockout_days": {
+              "mean": 22.66,
+              "p2_5": 19.0,
+              "p97_5": 25.775
+            },
+            "avg_stock_units": {
+              "mean": 32.429,
+              "p2_5": 31.72,
+              "p97_5": 33.126
+            },
+            "n_orders": {
+              "mean": 83.34,
+              "p2_5": 82.0,
+              "p97_5": 85.0
+            },
+            "holding_cost_eur": {
+              "mean": 46.57,
+              "p2_5": 45.552,
+              "p97_5": 47.57
+            },
+            "stockout_cost_eur": {
+              "mean": 9915.528,
+              "p2_5": 7658.591,
+              "p97_5": 12227.273
+            },
+            "order_cost_eur": {
+              "mean": 1250.1,
+              "p2_5": 1230.0,
+              "p97_5": 1275.0
+            },
+            "total_cost_eur": {
+              "mean": 11212.197,
+              "p2_5": 8968.484,
+              "p97_5": 13507.102
+            },
+            "cost_saving_vs_static_eur": {
+              "mean": -3718.31,
+              "p2_5": -6320.14,
+              "p97_5": -1093.627
+            },
+            "lost_units_reduction_vs_static": {
+              "mean": -78.224,
+              "p2_5": -130.969,
+              "p97_5": -25.467
+            }
+          }
+        },
+        "penalty_sensitivity": {
+          "0.25": {
+            "dinamica_ma7": 1067.62,
+            "dinamica_ml": -784.92
+          },
+          "0.5": {
+            "dinamica_ma7": 1555.95,
+            "dinamica_ml": -1762.72
+          },
+          "1.0": {
+            "dinamica_ma7": 2532.61,
+            "dinamica_ml": -3718.31
+          },
+          "2.0": {
+            "dinamica_ma7": 4485.91,
+            "dinamica_ml": -7629.49
+          }
+        }
+      },
+      "0.98": {
+        "atc_code": "R03",
+        "service_level": 0.98,
+        "lead_time_days": 3,
+        "lead_time_std_days": 0.5,
+        "n_days": 416,
+        "n_replicas": 50,
+        "policies": {
+          "estatica": {
+            "forecast": "MediaHistorica",
+            "safety_stock_units": 31.732,
+            "mean_reorder_point": 46.611,
+            "rop_coverage_pct": 90.07,
+            "fill_rate_pct": {
+              "mean": 97.674,
+              "p2_5": 96.346,
+              "p97_5": 98.992
+            },
+            "lost_units": {
+              "mean": 75.782,
+              "p2_5": 32.851,
+              "p97_5": 119.046
+            },
+            "stockout_days": {
+              "mean": 8.12,
+              "p2_5": 5.0,
+              "p97_5": 11.0
+            },
+            "avg_stock_units": {
+              "mean": 39.363,
+              "p2_5": 38.806,
+              "p97_5": 40.158
+            },
+            "n_orders": {
+              "mean": 96.5,
+              "p2_5": 95.0,
+              "p97_5": 98.0
+            },
+            "holding_cost_eur": {
+              "mean": 56.528,
+              "p2_5": 55.728,
+              "p97_5": 57.67
+            },
+            "stockout_cost_eur": {
+              "mean": 3789.082,
+              "p2_5": 1642.541,
+              "p97_5": 5952.316
+            },
+            "order_cost_eur": {
+              "mean": 1447.5,
+              "p2_5": 1425.0,
+              "p97_5": 1470.0
+            },
+            "total_cost_eur": {
+              "mean": 5293.11,
+              "p2_5": 3169.437,
+              "p97_5": 7447.888
+            }
+          },
+          "dinamica_ma7": {
+            "forecast": "MediaMovil7",
+            "safety_stock_units": 28.914,
+            "mean_reorder_point": 52.496,
+            "rop_coverage_pct": 94.67,
+            "fill_rate_pct": {
+              "mean": 98.825,
+              "p2_5": 97.826,
+              "p97_5": 99.673
+            },
+            "lost_units": {
+              "mean": 38.294,
+              "p2_5": 10.657,
+              "p97_5": 70.832
+            },
+            "stockout_days": {
+              "mean": 4.64,
+              "p2_5": 3.0,
+              "p97_5": 7.775
+            },
+            "avg_stock_units": {
+              "mean": 59.531,
+              "p2_5": 58.498,
+              "p97_5": 60.65
+            },
+            "n_orders": {
+              "mean": 55.68,
+              "p2_5": 55.0,
+              "p97_5": 56.0
+            },
+            "holding_cost_eur": {
+              "mean": 85.49,
+              "p2_5": 84.007,
+              "p97_5": 87.097
+            },
+            "stockout_cost_eur": {
+              "mean": 1914.714,
+              "p2_5": 532.857,
+              "p97_5": 3541.607
+            },
+            "order_cost_eur": {
+              "mean": 835.2,
+              "p2_5": 825.0,
+              "p97_5": 840.0
+            },
+            "total_cost_eur": {
+              "mean": 2835.404,
+              "p2_5": 1459.098,
+              "p97_5": 4451.429
+            },
+            "cost_saving_vs_static_eur": {
+              "mean": 2457.706,
+              "p2_5": 345.282,
+              "p97_5": 4430.879
+            },
+            "lost_units_reduction_vs_static": {
+              "mean": 37.487,
+              "p2_5": -5.011,
+              "p97_5": 77.256
+            }
+          },
+          "dinamica_ml": {
+            "forecast": "Blending",
+            "safety_stock_units": 27.722,
+            "mean_reorder_point": 44.316,
+            "rop_coverage_pct": 90.31,
+            "fill_rate_pct": {
+              "mean": 96.451,
+              "p2_5": 95.325,
+              "p97_5": 97.311
+            },
+            "lost_units": {
+              "mean": 115.615,
+              "p2_5": 87.598,
+              "p97_5": 152.304
+            },
+            "stockout_days": {
+              "mean": 14.98,
+              "p2_5": 12.225,
+              "p97_5": 18.0
+            },
+            "avg_stock_units": {
+              "mean": 38.689,
+              "p2_5": 37.926,
+              "p97_5": 39.453
+            },
+            "n_orders": {
+              "mean": 85.5,
+              "p2_5": 84.0,
+              "p97_5": 87.0
+            },
+            "holding_cost_eur": {
+              "mean": 55.56,
+              "p2_5": 54.463,
+              "p97_5": 56.657
+            },
+            "stockout_cost_eur": {
+              "mean": 5780.743,
+              "p2_5": 4379.881,
+              "p97_5": 7615.222
+            },
+            "order_cost_eur": {
+              "mean": 1282.5,
+              "p2_5": 1260.0,
+              "p97_5": 1305.0
+            },
+            "total_cost_eur": {
+              "mean": 7118.802,
+              "p2_5": 5725.399,
+              "p97_5": 8930.385
+            },
+            "cost_saving_vs_static_eur": {
+              "mean": -1825.692,
+              "p2_5": -3672.95,
+              "p97_5": 981.016
+            },
+            "lost_units_reduction_vs_static": {
+              "mean": -39.833,
+              "p2_5": -77.376,
+              "p97_5": 16.6
+            }
+          }
+        },
+        "penalty_sensitivity": {
+          "0.25": {
+            "dinamica_ma7": 1051.93,
+            "dinamica_ml": -331.95
+          },
+          "0.5": {
+            "dinamica_ma7": 1520.52,
+            "dinamica_ml": -829.86
+          },
+          "1.0": {
+            "dinamica_ma7": 2457.71,
+            "dinamica_ml": -1825.69
+          },
+          "2.0": {
+            "dinamica_ma7": 4332.07,
+            "dinamica_ml": -3817.35
+          }
+        }
+      }
+    },
+    "N05B": {
+      "0.9": {
+        "atc_code": "N05B",
+        "service_level": 0.9,
+        "lead_time_days": 4,
+        "lead_time_std_days": 0.6,
+        "n_days": 416,
+        "n_replicas": 50,
+        "policies": {
+          "estatica": {
+            "forecast": "MediaHistorica",
+            "safety_stock_units": 10.016,
+            "mean_reorder_point": 45.529,
+            "rop_coverage_pct": 91.02,
+            "fill_rate_pct": {
+              "mean": 99.232,
+              "p2_5": 98.68,
+              "p97_5": 99.686
+            },
+            "lost_units": {
+              "mean": 27.29,
+              "p2_5": 11.155,
+              "p97_5": 46.898
+            },
+            "stockout_days": {
+              "mean": 7.36,
+              "p2_5": 4.0,
+              "p97_5": 11.0
+            },
+            "avg_stock_units": {
+              "mean": 36.731,
+              "p2_5": 35.193,
+              "p97_5": 38.032
+            },
+            "n_orders": {
+              "mean": 71.12,
+              "p2_5": 70.0,
+              "p97_5": 72.0
+            },
+            "holding_cost_eur": {
+              "mean": 48.562,
+              "p2_5": 46.528,
+              "p97_5": 50.282
+            },
+            "stockout_cost_eur": {
+              "mean": 1228.048,
+              "p2_5": 501.987,
+              "p97_5": 2110.425
+            },
+            "order_cost_eur": {
+              "mean": 1066.8,
+              "p2_5": 1050.0,
+              "p97_5": 1080.0
+            },
+            "total_cost_eur": {
+              "mean": 2343.41,
+              "p2_5": 1616.055,
+              "p97_5": 3223.287
+            }
+          },
+          "dinamica_ma7": {
+            "forecast": "MediaMovil7",
+            "safety_stock_units": 15.814,
+            "mean_reorder_point": 49.805,
+            "rop_coverage_pct": 91.99,
+            "fill_rate_pct": {
+              "mean": 98.917,
+              "p2_5": 98.092,
+              "p97_5": 99.595
+            },
+            "lost_units": {
+              "mean": 38.475,
+              "p2_5": 14.392,
+              "p97_5": 67.776
+            },
+            "stockout_days": {
+              "mean": 7.76,
+              "p2_5": 4.0,
+              "p97_5": 12.0
+            },
+            "avg_stock_units": {
+              "mean": 41.73,
+              "p2_5": 40.713,
+              "p97_5": 42.881
+            },
+            "n_orders": {
+              "mean": 70.2,
+              "p2_5": 69.0,
+              "p97_5": 71.0
+            },
+            "holding_cost_eur": {
+              "mean": 55.171,
+              "p2_5": 53.826,
+              "p97_5": 56.692
+            },
+            "stockout_cost_eur": {
+              "mean": 1731.362,
+              "p2_5": 647.655,
+              "p97_5": 3049.939
+            },
+            "order_cost_eur": {
+              "mean": 1053.0,
+              "p2_5": 1035.0,
+              "p97_5": 1065.0
+            },
+            "total_cost_eur": {
+              "mean": 2839.533,
+              "p2_5": 1767.3,
+              "p97_5": 4156.474
+            },
+            "cost_saving_vs_static_eur": {
+              "mean": -496.123,
+              "p2_5": -1631.53,
+              "p97_5": 886.394
+            },
+            "lost_units_reduction_vs_static": {
+              "mean": -11.185,
+              "p2_5": -36.508,
+              "p97_5": 19.826
+            }
+          },
+          "dinamica_ml": {
+            "forecast": "Blending",
+            "safety_stock_units": 12.653,
+            "mean_reorder_point": 46.515,
+            "rop_coverage_pct": 91.02,
+            "fill_rate_pct": {
+              "mean": 99.254,
+              "p2_5": 98.718,
+              "p97_5": 99.718
+            },
+            "lost_units": {
+              "mean": 26.479,
+              "p2_5": 10.009,
+              "p97_5": 45.537
+            },
+            "stockout_days": {
+              "mean": 4.86,
+              "p2_5": 2.0,
+              "p97_5": 8.0
+            },
+            "avg_stock_units": {
+              "mean": 37.398,
+              "p2_5": 36.4,
+              "p97_5": 38.587
+            },
+            "n_orders": {
+              "mean": 72.5,
+              "p2_5": 71.0,
+              "p97_5": 73.775
+            },
+            "holding_cost_eur": {
+              "mean": 49.443,
+              "p2_5": 48.124,
+              "p97_5": 51.015
+            },
+            "stockout_cost_eur": {
+              "mean": 1191.549,
+              "p2_5": 450.424,
+              "p97_5": 2049.171
+            },
+            "order_cost_eur": {
+              "mean": 1087.5,
+              "p2_5": 1065.0,
+              "p97_5": 1106.625
+            },
+            "total_cost_eur": {
+              "mean": 2328.492,
+              "p2_5": 1591.643,
+              "p97_5": 3178.376
+            },
+            "cost_saving_vs_static_eur": {
+              "mean": 14.917,
+              "p2_5": -1229.509,
+              "p97_5": 1114.401
+            },
+            "lost_units_reduction_vs_static": {
+              "mean": 0.811,
+              "p2_5": -27.241,
+              "p97_5": 25.126
+            }
+          }
+        },
+        "penalty_sensitivity": {
+          "0.25": {
+            "dinamica_ma7": -118.64,
+            "dinamica_ml": -12.46
+          },
+          "0.5": {
+            "dinamica_ma7": -244.47,
+            "dinamica_ml": -3.33
+          },
+          "1.0": {
+            "dinamica_ma7": -496.12,
+            "dinamica_ml": 14.92
+          },
+          "2.0": {
+            "dinamica_ma7": -999.44,
+            "dinamica_ml": 51.42
+          }
+        }
+      },
+      "0.95": {
+        "atc_code": "N05B",
+        "service_level": 0.95,
+        "lead_time_days": 4,
+        "lead_time_std_days": 0.6,
+        "n_days": 416,
+        "n_replicas": 50,
+        "policies": {
+          "estatica": {
+            "forecast": "MediaHistorica",
+            "safety_stock_units": 15.966,
+            "mean_reorder_point": 51.479,
+            "rop_coverage_pct": 96.36,
+            "fill_rate_pct": {
+              "mean": 99.609,
+              "p2_5": 98.892,
+              "p97_5": 100.0
+            },
+            "lost_units": {
+              "mean": 13.887,
+              "p2_5": 0.0,
+              "p97_5": 39.364
+            },
+            "stockout_days": {
+              "mean": 2.12,
+              "p2_5": 0.0,
+              "p97_5": 4.775
+            },
+            "avg_stock_units": {
+              "mean": 42.478,
+              "p2_5": 41.642,
+              "p97_5": 43.571
+            },
+            "n_orders": {
+              "mean": 71.86,
+              "p2_5": 71.0,
+              "p97_5": 72.0
+            },
+            "holding_cost_eur": {
+              "mean": 56.159,
+              "p2_5": 55.054,
+              "p97_5": 57.605
+            },
+            "stockout_cost_eur": {
+              "mean": 624.91,
+              "p2_5": 0.0,
+              "p97_5": 1771.396
+            },
+            "order_cost_eur": {
+              "mean": 1077.9,
+              "p2_5": 1065.0,
+              "p97_5": 1080.0
+            },
+            "total_cost_eur": {
+              "mean": 1758.969,
+              "p2_5": 1136.586,
+              "p97_5": 2892.442
+            }
+          },
+          "dinamica_ma7": {
+            "forecast": "MediaMovil7",
+            "safety_stock_units": 19.264,
+            "mean_reorder_point": 53.255,
+            "rop_coverage_pct": 96.12,
+            "fill_rate_pct": {
+              "mean": 99.369,
+              "p2_5": 98.869,
+              "p97_5": 99.817
+            },
+            "lost_units": {
+              "mean": 22.414,
+              "p2_5": 6.512,
+              "p97_5": 40.18
+            },
+            "stockout_days": {
+              "mean": 4.66,
+              "p2_5": 2.0,
+              "p97_5": 8.775
+            },
+            "avg_stock_units": {
+              "mean": 45.599,
+              "p2_5": 44.625,
+              "p97_5": 46.814
+            },
+            "n_orders": {
+              "mean": 70.66,
+              "p2_5": 70.0,
+              "p97_5": 71.0
+            },
+            "holding_cost_eur": {
+              "mean": 60.286,
+              "p2_5": 58.998,
+              "p97_5": 61.893
+            },
+            "stockout_cost_eur": {
+              "mean": 1008.617,
+              "p2_5": 293.03,
+              "p97_5": 1808.092
+            },
+            "order_cost_eur": {
+              "mean": 1059.9,
+              "p2_5": 1050.0,
+              "p97_5": 1065.0
+            },
+            "total_cost_eur": {
+              "mean": 2128.803,
+              "p2_5": 1417.895,
+              "p97_5": 2929.412
+            },
+            "cost_saving_vs_static_eur": {
+              "mean": -369.834,
+              "p2_5": -1334.508,
+              "p97_5": 498.408
+            },
+            "lost_units_reduction_vs_static": {
+              "mean": -8.527,
+              "p2_5": -30.23,
+              "p97_5": 11.156
+            }
+          },
+          "dinamica_ml": {
+            "forecast": "Blending",
+            "safety_stock_units": 19.794,
+            "mean_reorder_point": 53.655,
+            "rop_coverage_pct": 96.6,
+            "fill_rate_pct": {
+              "mean": 99.68,
+              "p2_5": 99.456,
+              "p97_5": 99.973
+            },
+            "lost_units": {
+              "mean": 11.378,
+              "p2_5": 0.962,
+              "p97_5": 19.337
+            },
+            "stockout_days": {
+              "mean": 2.54,
+              "p2_5": 1.0,
+              "p97_5": 4.0
+            },
+            "avg_stock_units": {
+              "mean": 44.173,
+              "p2_5": 42.81,
+              "p97_5": 45.659
+            },
+            "n_orders": {
+              "mean": 72.9,
+              "p2_5": 72.0,
+              "p97_5": 74.0
+            },
+            "holding_cost_eur": {
+              "mean": 58.401,
+              "p2_5": 56.598,
+              "p97_5": 60.365
+            },
+            "stockout_cost_eur": {
+              "mean": 512.003,
+              "p2_5": 43.312,
+              "p97_5": 870.156
+            },
+            "order_cost_eur": {
+              "mean": 1093.5,
+              "p2_5": 1080.0,
+              "p97_5": 1110.0
+            },
+            "total_cost_eur": {
+              "mean": 1663.904,
+              "p2_5": 1211.998,
+              "p97_5": 2025.254
+            },
+            "cost_saving_vs_static_eur": {
+              "mean": 95.065,
+              "p2_5": -286.298,
+              "p97_5": 839.56
+            },
+            "lost_units_reduction_vs_static": {
+              "mean": 2.509,
+              "p2_5": -6.319,
+              "p97_5": 19.038
+            }
+          }
+        },
+        "penalty_sensitivity": {
+          "0.25": {
+            "dinamica_ma7": -82.05,
+            "dinamica_ml": 10.38
+          },
+          "0.5": {
+            "dinamica_ma7": -177.98,
+            "dinamica_ml": 38.61
+          },
+          "1.0": {
+            "dinamica_ma7": -369.83,
+            "dinamica_ml": 95.06
+          },
+          "2.0": {
+            "dinamica_ma7": -753.54,
+            "dinamica_ml": 207.97
+          }
+        }
+      },
+      "0.98": {
+        "atc_code": "N05B",
+        "service_level": 0.98,
+        "lead_time_days": 4,
+        "lead_time_std_days": 0.6,
+        "n_days": 416,
+        "n_replicas": 50,
+        "policies": {
+          "estatica": {
+            "forecast": "MediaHistorica",
+            "safety_stock_units": 33.016,
+            "mean_reorder_point": 68.529,
+            "rop_coverage_pct": 99.76,
+            "fill_rate_pct": {
+              "mean": 100.0,
+              "p2_5": 100.0,
+              "p97_5": 100.0
+            },
+            "lost_units": {
+              "mean": 0.0,
+              "p2_5": 0.0,
+              "p97_5": 0.0
+            },
+            "stockout_days": {
+              "mean": 0.0,
+              "p2_5": 0.0,
+              "p97_5": 0.0
+            },
+            "avg_stock_units": {
+              "mean": 59.642,
+              "p2_5": 58.652,
+              "p97_5": 60.558
+            },
+            "n_orders": {
+              "mean": 72.0,
+              "p2_5": 72.0,
+              "p97_5": 72.0
+            },
+            "holding_cost_eur": {
+              "mean": 78.852,
+              "p2_5": 77.542,
+              "p97_5": 80.063
+            },
+            "stockout_cost_eur": {
+              "mean": 0.0,
+              "p2_5": 0.0,
+              "p97_5": 0.0
+            },
+            "order_cost_eur": {
+              "mean": 1080.0,
+              "p2_5": 1080.0,
+              "p97_5": 1080.0
+            },
+            "total_cost_eur": {
+              "mean": 1158.852,
+              "p2_5": 1157.542,
+              "p97_5": 1160.063
+            }
+          },
+          "dinamica_ma7": {
+            "forecast": "MediaMovil7",
+            "safety_stock_units": 31.994,
+            "mean_reorder_point": 65.985,
+            "rop_coverage_pct": 99.76,
+            "fill_rate_pct": {
+              "mean": 100.0,
+              "p2_5": 100.0,
+              "p97_5": 100.0
+            },
+            "lost_units": {
+              "mean": 0.0,
+              "p2_5": 0.0,
+              "p97_5": 0.0
+            },
+            "stockout_days": {
+              "mean": 0.0,
+              "p2_5": 0.0,
+              "p97_5": 0.0
+            },
+            "avg_stock_units": {
+              "mean": 58.197,
+              "p2_5": 57.189,
+              "p97_5": 59.276
+            },
+            "n_orders": {
+              "mean": 71.0,
+              "p2_5": 71.0,
+              "p97_5": 71.0
+            },
+            "holding_cost_eur": {
+              "mean": 76.941,
+              "p2_5": 75.609,
+              "p97_5": 78.368
+            },
+            "stockout_cost_eur": {
+              "mean": 0.0,
+              "p2_5": 0.0,
+              "p97_5": 0.0
+            },
+            "order_cost_eur": {
+              "mean": 1065.0,
+              "p2_5": 1065.0,
+              "p97_5": 1065.0
+            },
+            "total_cost_eur": {
+              "mean": 1141.941,
+              "p2_5": 1140.609,
+              "p97_5": 1143.368
+            },
+            "cost_saving_vs_static_eur": {
+              "mean": 16.911,
+              "p2_5": 15.248,
+              "p97_5": 19.197
+            },
+            "lost_units_reduction_vs_static": {
+              "mean": 0.0,
+              "p2_5": 0.0,
+              "p97_5": 0.0
+            }
+          },
+          "dinamica_ml": {
+            "forecast": "Blending",
+            "safety_stock_units": 33.129,
+            "mean_reorder_point": 66.99,
+            "rop_coverage_pct": 99.76,
+            "fill_rate_pct": {
+              "mean": 99.983,
+              "p2_5": 99.905,
+              "p97_5": 100.0
+            },
+            "lost_units": {
+              "mean": 0.612,
+              "p2_5": 0.0,
+              "p97_5": 3.384
+            },
+            "stockout_days": {
+              "mean": 0.2,
+              "p2_5": 0.0,
+              "p97_5": 1.0
+            },
+            "avg_stock_units": {
+              "mean": 57.021,
+              "p2_5": 55.865,
+              "p97_5": 58.559
+            },
+            "n_orders": {
+              "mean": 73.82,
+              "p2_5": 73.0,
+              "p97_5": 74.0
+            },
+            "holding_cost_eur": {
+              "mean": 75.386,
+              "p2_5": 73.858,
+              "p97_5": 77.42
+            },
+            "stockout_cost_eur": {
+              "mean": 27.538,
+              "p2_5": 0.0,
+              "p97_5": 152.288
+            },
+            "order_cost_eur": {
+              "mean": 1107.3,
+              "p2_5": 1095.0,
+              "p97_5": 1110.0
+            },
+            "total_cost_eur": {
+              "mean": 1210.224,
+              "p2_5": 1183.858,
+              "p97_5": 1324.64
+            },
+            "cost_saving_vs_static_eur": {
+              "mean": -51.372,
+              "p2_5": -165.551,
+              "p97_5": -24.834
+            },
+            "lost_units_reduction_vs_static": {
+              "mean": -0.612,
+              "p2_5": -3.384,
+              "p97_5": 0.0
+            }
+          }
+        },
+        "penalty_sensitivity": {
+          "0.25": {
+            "dinamica_ma7": 16.91,
+            "dinamica_ml": -30.72
+          },
+          "0.5": {
+            "dinamica_ma7": 16.91,
+            "dinamica_ml": -37.6
+          },
+          "1.0": {
+            "dinamica_ma7": 16.91,
+            "dinamica_ml": -51.37
+          },
+          "2.0": {
+            "dinamica_ma7": 16.91,
+            "dinamica_ml": -78.91
+          }
+        }
+      }
+    }
+  }
+}

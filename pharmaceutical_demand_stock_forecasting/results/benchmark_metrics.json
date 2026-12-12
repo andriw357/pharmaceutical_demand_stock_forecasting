@@ -1,0 +1,1811 @@
+{
+  "generated_at": "2026-11-04 20:40:38",
+  "targets": [
+    "N02BE",
+    "M01AE",
+    "R03",
+    "N05B"
+  ],
+  "categories": {
+    "N02BE": {
+      "horizon_days": 1,
+      "split": {
+        "train": [
+          "2014-01-30",
+          "2017-08-18"
+        ],
+        "val": [
+          "2017-08-19",
+          "2018-08-18"
+        ],
+        "test": [
+          "2018-08-19",
+          "2019-10-08"
+        ],
+        "n_train": 1297,
+        "n_val": 365,
+        "n_test": 416
+      },
+      "naive_mae_train": 12.1647,
+      "xgboost_tweedie": false,
+      "selected_model": "Blending",
+      "selected_ml_model": "Blending",
+      "best_baseline_in_validation": "MediaMovil7",
+      "test_blocks_won_vs_best_baseline": 4,
+      "blending_weights": {
+        "RandomForest": 0.1,
+        "XGBoost": 0.6,
+        "BiLSTM": 0.3
+      },
+      "bilstm": {
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "best_epochs": [
+          1,
+          1,
+          1
+        ],
+        "test_mae_by_seed": [
+          9.3498,
+          9.3765,
+          9.1876
+        ]
+      },
+      "validation": {
+        "MediaHistorica": {
+          "MAE": 10.8551,
+          "RMSE": 13.8169,
+          "WAPE": 37.18,
+          "MASE": 0.8923,
+          "R2": -0.0026
+        },
+        "Naive": {
+          "MAE": 11.5253,
+          "RMSE": 16.2597,
+          "WAPE": 39.48,
+          "MASE": 0.9474,
+          "R2": -0.3884
+        },
+        "NaiveEstacional7": {
+          "MAE": 11.8936,
+          "RMSE": 15.8705,
+          "WAPE": 40.74,
+          "MASE": 0.9777,
+          "R2": -0.3227
+        },
+        "MediaMovil7": {
+          "MAE": 8.9302,
+          "RMSE": 12.1081,
+          "WAPE": 30.59,
+          "MASE": 0.7341,
+          "R2": 0.2301
+        },
+        "RandomForest": {
+          "MAE": 8.7217,
+          "RMSE": 11.7117,
+          "WAPE": 29.87,
+          "MASE": 0.717,
+          "R2": 0.2797
+        },
+        "XGBoost": {
+          "MAE": 8.5262,
+          "RMSE": 11.3628,
+          "WAPE": 29.2,
+          "MASE": 0.7009,
+          "R2": 0.3219
+        },
+        "BiLSTM": {
+          "MAE": 8.6707,
+          "RMSE": 11.687,
+          "WAPE": 29.7,
+          "MASE": 0.7128,
+          "R2": 0.2827
+        },
+        "Blending": {
+          "MAE": 8.4388,
+          "RMSE": 11.3473,
+          "WAPE": 28.9,
+          "MASE": 0.6937,
+          "R2": 0.3238
+        }
+      },
+      "test": {
+        "MediaHistorica": {
+          "MAE": 12.3901,
+          "RMSE": 15.8733,
+          "WAPE": 40.43,
+          "MASE": 1.0185,
+          "R2": -0.0032
+        },
+        "Naive": {
+          "MAE": 12.2545,
+          "RMSE": 16.2376,
+          "WAPE": 39.99,
+          "MASE": 1.0074,
+          "R2": -0.0498
+        },
+        "NaiveEstacional7": {
+          "MAE": 12.2611,
+          "RMSE": 16.3751,
+          "WAPE": 40.01,
+          "MASE": 1.0079,
+          "R2": -0.0677
+        },
+        "MediaMovil7": {
+          "MAE": 9.8289,
+          "RMSE": 12.9356,
+          "WAPE": 32.07,
+          "MASE": 0.808,
+          "R2": 0.3337
+        },
+        "RandomForest": {
+          "MAE": 9.4037,
+          "RMSE": 12.1615,
+          "WAPE": 30.69,
+          "MASE": 0.773,
+          "R2": 0.4111
+        },
+        "XGBoost": {
+          "MAE": 9.2092,
+          "RMSE": 12.1061,
+          "WAPE": 30.05,
+          "MASE": 0.757,
+          "R2": 0.4164
+        },
+        "BiLSTM": {
+          "MAE": 9.1495,
+          "RMSE": 12.1653,
+          "WAPE": 29.86,
+          "MASE": 0.7521,
+          "R2": 0.4107
+        },
+        "Blending": {
+          "MAE": 9.1476,
+          "RMSE": 11.9837,
+          "WAPE": 29.85,
+          "MASE": 0.752,
+          "R2": 0.4282
+        }
+      },
+      "test_block_mae": {
+        "MediaHistorica": [
+          10.3386,
+          17.572,
+          9.7639,
+          11.8858
+        ],
+        "Naive": [
+          12.0452,
+          18.6087,
+          9.9233,
+          8.441
+        ],
+        "NaiveEstacional7": [
+          12.9606,
+          17.3743,
+          9.3986,
+          9.3111
+        ],
+        "MediaMovil7": [
+          10.3728,
+          14.2464,
+          7.6278,
+          7.0688
+        ],
+        "RandomForest": [
+          9.7837,
+          13.1191,
+          7.7311,
+          6.9811
+        ],
+        "XGBoost": [
+          9.319,
+          12.9248,
+          7.4909,
+          7.102
+        ],
+        "BiLSTM": [
+          9.5708,
+          13.2233,
+          7.0039,
+          6.7999
+        ],
+        "Blending": [
+          9.4021,
+          12.9402,
+          7.3383,
+          6.9099
+        ]
+      },
+      "next_forecast": {
+        "first_date": "2019-10-09",
+        "MediaHistorica": 29.742,
+        "Naive": 44.3,
+        "NaiveEstacional7": 30.2,
+        "MediaMovil7": 35.45,
+        "RandomForest": 35.058,
+        "XGBoost": 34.233,
+        "BiLSTM": 37.776,
+        "Blending": 35.378
+      },
+      "lead_time_horizon": {
+        "horizon_days": 2,
+        "split": {
+          "train": [
+            "2014-01-30",
+            "2017-08-18"
+          ],
+          "val": [
+            "2017-08-19",
+            "2018-08-18"
+          ],
+          "test": [
+            "2018-08-19",
+            "2019-10-08"
+          ],
+          "n_train": 1296,
+          "n_val": 364,
+          "n_test": 415
+        },
+        "naive_mae_train": 21.7657,
+        "xgboost_tweedie": false,
+        "selected_model": "Blending",
+        "selected_ml_model": "Blending",
+        "best_baseline_in_validation": "MediaMovil7",
+        "test_blocks_won_vs_best_baseline": 4,
+        "blending_weights": {
+          "RandomForest": 0.2,
+          "XGBoost": 0.5,
+          "BiLSTM": 0.3
+        },
+        "bilstm": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "best_epochs": [
+            1,
+            1,
+            1
+          ],
+          "test_mae_by_seed": [
+            14.1807,
+            14.7242,
+            13.9027
+          ]
+        },
+        "validation": {
+          "MediaHistorica": {
+            "MAE": 18.1244,
+            "RMSE": 22.3504,
+            "WAPE": 31.02,
+            "MASE": 0.8327,
+            "R2": -0.0038
+          },
+          "Naive": {
+            "MAE": 20.0263,
+            "RMSE": 27.953,
+            "WAPE": 34.28,
+            "MASE": 0.9201,
+            "R2": -0.5701
+          },
+          "NaiveEstacional7": {
+            "MAE": 16.4631,
+            "RMSE": 21.2906,
+            "WAPE": 28.18,
+            "MASE": 0.7564,
+            "R2": 0.0892
+          },
+          "MediaMovil7": {
+            "MAE": 13.6066,
+            "RMSE": 17.8384,
+            "WAPE": 23.29,
+            "MASE": 0.6251,
+            "R2": 0.3606
+          },
+          "RandomForest": {
+            "MAE": 13.4569,
+            "RMSE": 17.4076,
+            "WAPE": 23.03,
+            "MASE": 0.6183,
+            "R2": 0.3911
+          },
+          "XGBoost": {
+            "MAE": 13.0454,
+            "RMSE": 16.8861,
+            "WAPE": 22.33,
+            "MASE": 0.5994,
+            "R2": 0.427
+          },
+          "BiLSTM": {
+            "MAE": 13.5112,
+            "RMSE": 17.4644,
+            "WAPE": 23.13,
+            "MASE": 0.6208,
+            "R2": 0.3871
+          },
+          "Blending": {
+            "MAE": 12.9916,
+            "RMSE": 16.7823,
+            "WAPE": 22.24,
+            "MASE": 0.5969,
+            "R2": 0.4341
+          }
+        },
+        "test": {
+          "MediaHistorica": {
+            "MAE": 21.1349,
+            "RMSE": 27.2919,
+            "WAPE": 34.49,
+            "MASE": 0.971,
+            "R2": -0.0044
+          },
+          "Naive": {
+            "MAE": 21.3435,
+            "RMSE": 28.87,
+            "WAPE": 34.83,
+            "MASE": 0.9806,
+            "R2": -0.1239
+          },
+          "NaiveEstacional7": {
+            "MAE": 18.1548,
+            "RMSE": 23.9889,
+            "WAPE": 29.62,
+            "MASE": 0.8341,
+            "R2": 0.224
+          },
+          "MediaMovil7": {
+            "MAE": 15.5548,
+            "RMSE": 20.2762,
+            "WAPE": 25.38,
+            "MASE": 0.7146,
+            "R2": 0.4456
+          },
+          "RandomForest": {
+            "MAE": 14.5345,
+            "RMSE": 19.3511,
+            "WAPE": 23.72,
+            "MASE": 0.6678,
+            "R2": 0.4951
+          },
+          "XGBoost": {
+            "MAE": 14.361,
+            "RMSE": 19.2922,
+            "WAPE": 23.43,
+            "MASE": 0.6598,
+            "R2": 0.4981
+          },
+          "BiLSTM": {
+            "MAE": 13.9101,
+            "RMSE": 18.6191,
+            "WAPE": 22.7,
+            "MASE": 0.6391,
+            "R2": 0.5325
+          },
+          "Blending": {
+            "MAE": 14.0989,
+            "RMSE": 18.7876,
+            "WAPE": 23.01,
+            "MASE": 0.6478,
+            "R2": 0.524
+          }
+        },
+        "test_block_mae": {
+          "MediaHistorica": [
+            16.1235,
+            29.8383,
+            16.6031,
+            21.9831
+          ],
+          "Naive": [
+            21.6668,
+            32.4894,
+            16.1904,
+            14.9662
+          ],
+          "NaiveEstacional7": [
+            19.276,
+            24.095,
+            14.5967,
+            14.6175
+          ],
+          "MediaMovil7": [
+            16.0295,
+            22.4435,
+            11.6437,
+            12.0687
+          ],
+          "RandomForest": [
+            15.1023,
+            20.6068,
+            11.2088,
+            11.1878
+          ],
+          "XGBoost": [
+            14.9559,
+            19.9418,
+            11.3839,
+            11.1314
+          ],
+          "BiLSTM": [
+            13.9572,
+            20.4597,
+            10.0327,
+            11.1647
+          ],
+          "Blending": [
+            14.5111,
+            20.0437,
+            10.8114,
+            10.9994
+          ]
+        },
+        "next_forecast": {
+          "first_date": "2019-10-09",
+          "MediaHistorica": 59.484,
+          "Naive": 88.6,
+          "NaiveEstacional7": 70.6,
+          "MediaMovil7": 70.9,
+          "RandomForest": 65.728,
+          "XGBoost": 71.593,
+          "BiLSTM": 72.388,
+          "Blending": 70.658
+        }
+      }
+    },
+    "M01AE": {
+      "horizon_days": 1,
+      "split": {
+        "train": [
+          "2014-01-30",
+          "2017-08-18"
+        ],
+        "val": [
+          "2017-08-19",
+          "2018-08-18"
+        ],
+        "test": [
+          "2018-08-19",
+          "2019-10-08"
+        ],
+        "n_train": 1297,
+        "n_val": 365,
+        "n_test": 416
+      },
+      "naive_mae_train": 2.2571,
+      "xgboost_tweedie": false,
+      "selected_model": "BiLSTM",
+      "selected_ml_model": "BiLSTM",
+      "best_baseline_in_validation": "MediaHistorica",
+      "test_blocks_won_vs_best_baseline": 4,
+      "blending_weights": {
+        "RandomForest": 0.0,
+        "XGBoost": 0.0,
+        "BiLSTM": 1.0
+      },
+      "bilstm": {
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "best_epochs": [
+          2,
+          2,
+          2
+        ],
+        "test_mae_by_seed": [
+          1.6331,
+          1.6505,
+          1.6579
+        ]
+      },
+      "validation": {
+        "MediaHistorica": {
+          "MAE": 1.6533,
+          "RMSE": 2.0388,
+          "WAPE": 43.72,
+          "MASE": 0.7325,
+          "R2": -0.0076
+        },
+        "Naive": {
+          "MAE": 2.2632,
+          "RMSE": 2.8745,
+          "WAPE": 59.84,
+          "MASE": 1.0027,
+          "R2": -1.003
+        },
+        "NaiveEstacional7": {
+          "MAE": 2.2492,
+          "RMSE": 2.8856,
+          "WAPE": 59.47,
+          "MASE": 0.9965,
+          "R2": -1.0185
+        },
+        "MediaMovil7": {
+          "MAE": 1.6857,
+          "RMSE": 2.1576,
+          "WAPE": 44.57,
+          "MASE": 0.7468,
+          "R2": -0.1285
+        },
+        "RandomForest": {
+          "MAE": 1.6281,
+          "RMSE": 2.0262,
+          "WAPE": 43.05,
+          "MASE": 0.7213,
+          "R2": 0.0048
+        },
+        "XGBoost": {
+          "MAE": 1.6606,
+          "RMSE": 2.0535,
+          "WAPE": 43.91,
+          "MASE": 0.7357,
+          "R2": -0.0222
+        },
+        "BiLSTM": {
+          "MAE": 1.5984,
+          "RMSE": 2.0,
+          "WAPE": 42.26,
+          "MASE": 0.7082,
+          "R2": 0.0303
+        },
+        "Blending": {
+          "MAE": 1.5984,
+          "RMSE": 2.0,
+          "WAPE": 42.26,
+          "MASE": 0.7082,
+          "R2": 0.0303
+        }
+      },
+      "test": {
+        "MediaHistorica": {
+          "MAE": 1.7427,
+          "RMSE": 2.2635,
+          "WAPE": 45.47,
+          "MASE": 0.7721,
+          "R2": -0.0015
+        },
+        "Naive": {
+          "MAE": 2.1943,
+          "RMSE": 2.8236,
+          "WAPE": 57.25,
+          "MASE": 0.9722,
+          "R2": -0.5584
+        },
+        "NaiveEstacional7": {
+          "MAE": 2.174,
+          "RMSE": 2.8246,
+          "WAPE": 56.72,
+          "MASE": 0.9632,
+          "R2": -0.5596
+        },
+        "MediaMovil7": {
+          "MAE": 1.6514,
+          "RMSE": 2.1445,
+          "WAPE": 43.09,
+          "MASE": 0.7317,
+          "R2": 0.101
+        },
+        "RandomForest": {
+          "MAE": 1.6702,
+          "RMSE": 2.1462,
+          "WAPE": 43.58,
+          "MASE": 0.74,
+          "R2": 0.0996
+        },
+        "XGBoost": {
+          "MAE": 1.6758,
+          "RMSE": 2.1639,
+          "WAPE": 43.72,
+          "MASE": 0.7425,
+          "R2": 0.0847
+        },
+        "BiLSTM": {
+          "MAE": 1.6429,
+          "RMSE": 2.1214,
+          "WAPE": 42.86,
+          "MASE": 0.7279,
+          "R2": 0.1203
+        },
+        "Blending": {
+          "MAE": 1.6429,
+          "RMSE": 2.1214,
+          "WAPE": 42.86,
+          "MASE": 0.7279,
+          "R2": 0.1203
+        }
+      },
+      "test_block_mae": {
+        "MediaHistorica": [
+          1.5654,
+          2.2053,
+          1.5393,
+          1.6609
+        ],
+        "Naive": [
+          2.1103,
+          2.4549,
+          1.9743,
+          2.2376
+        ],
+        "NaiveEstacional7": [
+          2.0539,
+          2.4174,
+          2.0788,
+          2.1456
+        ],
+        "MediaMovil7": [
+          1.5822,
+          1.8432,
+          1.5104,
+          1.6698
+        ],
+        "RandomForest": [
+          1.5784,
+          2.0139,
+          1.5325,
+          1.5559
+        ],
+        "XGBoost": [
+          1.5616,
+          2.0585,
+          1.5185,
+          1.5646
+        ],
+        "BiLSTM": [
+          1.5309,
+          1.9908,
+          1.4705,
+          1.5794
+        ],
+        "Blending": [
+          1.5309,
+          1.9908,
+          1.4705,
+          1.5794
+        ]
+      },
+      "next_forecast": {
+        "first_date": "2019-10-09",
+        "MediaHistorica": 3.92,
+        "Naive": 1.73,
+        "NaiveEstacional7": 3.274,
+        "MediaMovil7": 4.985,
+        "RandomForest": 3.783,
+        "XGBoost": 3.768,
+        "BiLSTM": 3.587,
+        "Blending": 3.587
+      },
+      "lead_time_horizon": {
+        "horizon_days": 2,
+        "split": {
+          "train": [
+            "2014-01-30",
+            "2017-08-18"
+          ],
+          "val": [
+            "2017-08-19",
+            "2018-08-18"
+          ],
+          "test": [
+            "2018-08-19",
+            "2019-10-08"
+          ],
+          "n_train": 1296,
+          "n_val": 364,
+          "n_test": 415
+        },
+        "naive_mae_train": 3.9813,
+        "xgboost_tweedie": false,
+        "selected_model": "Blending",
+        "selected_ml_model": "Blending",
+        "best_baseline_in_validation": "MediaHistorica",
+        "test_blocks_won_vs_best_baseline": 3,
+        "blending_weights": {
+          "RandomForest": 0.0,
+          "XGBoost": 0.3,
+          "BiLSTM": 0.7
+        },
+        "bilstm": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "best_epochs": [
+            1,
+            1,
+            1
+          ],
+          "test_mae_by_seed": [
+            2.5956,
+            2.5427,
+            2.6133
+          ]
+        },
+        "validation": {
+          "MediaHistorica": {
+            "MAE": 2.3374,
+            "RMSE": 2.8938,
+            "WAPE": 30.93,
+            "MASE": 0.5871,
+            "R2": -0.0158
+          },
+          "Naive": {
+            "MAE": 3.938,
+            "RMSE": 5.0299,
+            "WAPE": 52.11,
+            "MASE": 0.9891,
+            "R2": -2.069
+          },
+          "NaiveEstacional7": {
+            "MAE": 3.08,
+            "RMSE": 3.9549,
+            "WAPE": 40.76,
+            "MASE": 0.7736,
+            "R2": -0.8973
+          },
+          "MediaMovil7": {
+            "MAE": 2.4909,
+            "RMSE": 3.2053,
+            "WAPE": 32.96,
+            "MASE": 0.6256,
+            "R2": -0.2463
+          },
+          "RandomForest": {
+            "MAE": 2.2694,
+            "RMSE": 2.8661,
+            "WAPE": 30.03,
+            "MASE": 0.57,
+            "R2": 0.0035
+          },
+          "XGBoost": {
+            "MAE": 2.2762,
+            "RMSE": 2.8605,
+            "WAPE": 30.12,
+            "MASE": 0.5717,
+            "R2": 0.0074
+          },
+          "BiLSTM": {
+            "MAE": 2.2494,
+            "RMSE": 2.8368,
+            "WAPE": 29.77,
+            "MASE": 0.565,
+            "R2": 0.0238
+          },
+          "Blending": {
+            "MAE": 2.2301,
+            "RMSE": 2.8165,
+            "WAPE": 29.51,
+            "MASE": 0.5601,
+            "R2": 0.0377
+          }
+        },
+        "test": {
+          "MediaHistorica": {
+            "MAE": 2.7719,
+            "RMSE": 3.5395,
+            "WAPE": 36.14,
+            "MASE": 0.6962,
+            "R2": -0.0023
+          },
+          "Naive": {
+            "MAE": 3.8874,
+            "RMSE": 4.9772,
+            "WAPE": 50.69,
+            "MASE": 0.9764,
+            "R2": -0.9819
+          },
+          "NaiveEstacional7": {
+            "MAE": 3.0946,
+            "RMSE": 3.9439,
+            "WAPE": 40.35,
+            "MASE": 0.7773,
+            "R2": -0.2445
+          },
+          "MediaMovil7": {
+            "MAE": 2.5441,
+            "RMSE": 3.2155,
+            "WAPE": 33.17,
+            "MASE": 0.639,
+            "R2": 0.1728
+          },
+          "RandomForest": {
+            "MAE": 2.6731,
+            "RMSE": 3.3909,
+            "WAPE": 34.86,
+            "MASE": 0.6714,
+            "R2": 0.0801
+          },
+          "XGBoost": {
+            "MAE": 2.7561,
+            "RMSE": 3.5092,
+            "WAPE": 35.94,
+            "MASE": 0.6923,
+            "R2": 0.0147
+          },
+          "BiLSTM": {
+            "MAE": 2.5713,
+            "RMSE": 3.2543,
+            "WAPE": 33.53,
+            "MASE": 0.6458,
+            "R2": 0.1527
+          },
+          "Blending": {
+            "MAE": 2.6129,
+            "RMSE": 3.3066,
+            "WAPE": 34.07,
+            "MASE": 0.6563,
+            "R2": 0.1252
+          }
+        },
+        "test_block_mae": {
+          "MediaHistorica": [
+            2.216,
+            3.9225,
+            2.4453,
+            2.5014
+          ],
+          "Naive": [
+            3.8484,
+            4.222,
+            3.5408,
+            3.9388
+          ],
+          "NaiveEstacional7": [
+            2.905,
+            3.1765,
+            3.1244,
+            3.1734
+          ],
+          "MediaMovil7": [
+            2.4672,
+            2.8481,
+            2.3166,
+            2.5443
+          ],
+          "RandomForest": [
+            2.3578,
+            3.6216,
+            2.3898,
+            2.3197
+          ],
+          "XGBoost": [
+            2.469,
+            3.7411,
+            2.5345,
+            2.2752
+          ],
+          "BiLSTM": [
+            2.2435,
+            3.4664,
+            2.2358,
+            2.3373
+          ],
+          "Blending": [
+            2.3084,
+            3.5438,
+            2.3001,
+            2.2962
+          ]
+        },
+        "next_forecast": {
+          "first_date": "2019-10-09",
+          "MediaHistorica": 7.84,
+          "Naive": 3.46,
+          "NaiveEstacional7": 6.274,
+          "MediaMovil7": 9.97,
+          "RandomForest": 8.515,
+          "XGBoost": 7.618,
+          "BiLSTM": 7.302,
+          "Blending": 7.397
+        }
+      }
+    },
+    "R03": {
+      "horizon_days": 1,
+      "split": {
+        "train": [
+          "2014-01-30",
+          "2017-08-18"
+        ],
+        "val": [
+          "2017-08-19",
+          "2018-08-18"
+        ],
+        "test": [
+          "2018-08-19",
+          "2019-10-08"
+        ],
+        "n_train": 1297,
+        "n_val": 365,
+        "n_test": 416
+      },
+      "naive_mae_train": 5.1218,
+      "xgboost_tweedie": true,
+      "selected_model": "Blending",
+      "selected_ml_model": "Blending",
+      "best_baseline_in_validation": "MediaHistorica",
+      "test_blocks_won_vs_best_baseline": 3,
+      "blending_weights": {
+        "RandomForest": 0.0,
+        "XGBoost": 0.4,
+        "BiLSTM": 0.6
+      },
+      "bilstm": {
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "best_epochs": [
+          3,
+          1,
+          4
+        ],
+        "test_mae_by_seed": [
+          5.7285,
+          5.6167,
+          5.8095
+        ]
+      },
+      "validation": {
+        "MediaHistorica": {
+          "MAE": 4.552,
+          "RMSE": 6.5685,
+          "WAPE": 76.28,
+          "MASE": 0.8888,
+          "R2": -0.0402
+        },
+        "Naive": {
+          "MAE": 5.9822,
+          "RMSE": 8.556,
+          "WAPE": 100.24,
+          "MASE": 1.168,
+          "R2": -0.765
+        },
+        "NaiveEstacional7": {
+          "MAE": 5.8616,
+          "RMSE": 8.4479,
+          "WAPE": 98.22,
+          "MASE": 1.1445,
+          "R2": -0.7206
+        },
+        "MediaMovil7": {
+          "MAE": 4.7112,
+          "RMSE": 6.6356,
+          "WAPE": 78.94,
+          "MASE": 0.9198,
+          "R2": -0.0616
+        },
+        "RandomForest": {
+          "MAE": 4.4942,
+          "RMSE": 6.3296,
+          "WAPE": 75.31,
+          "MASE": 0.8775,
+          "R2": 0.0341
+        },
+        "XGBoost": {
+          "MAE": 4.3597,
+          "RMSE": 6.4119,
+          "WAPE": 73.05,
+          "MASE": 0.8512,
+          "R2": 0.0088
+        },
+        "BiLSTM": {
+          "MAE": 4.3251,
+          "RMSE": 6.2238,
+          "WAPE": 72.47,
+          "MASE": 0.8445,
+          "R2": 0.0661
+        },
+        "Blending": {
+          "MAE": 4.2999,
+          "RMSE": 6.2504,
+          "WAPE": 72.05,
+          "MASE": 0.8395,
+          "R2": 0.0581
+        }
+      },
+      "test": {
+        "MediaHistorica": {
+          "MAE": 5.8652,
+          "RMSE": 8.7023,
+          "WAPE": 74.9,
+          "MASE": 1.1452,
+          "R2": -0.1222
+        },
+        "Naive": {
+          "MAE": 7.9581,
+          "RMSE": 11.1522,
+          "WAPE": 101.62,
+          "MASE": 1.5538,
+          "R2": -0.8429
+        },
+        "NaiveEstacional7": {
+          "MAE": 8.0385,
+          "RMSE": 11.0603,
+          "WAPE": 102.65,
+          "MASE": 1.5695,
+          "R2": -0.8127
+        },
+        "MediaMovil7": {
+          "MAE": 6.1005,
+          "RMSE": 8.2794,
+          "WAPE": 77.9,
+          "MASE": 1.1911,
+          "R2": -0.0157
+        },
+        "RandomForest": {
+          "MAE": 5.8125,
+          "RMSE": 8.3591,
+          "WAPE": 74.22,
+          "MASE": 1.1349,
+          "R2": -0.0354
+        },
+        "XGBoost": {
+          "MAE": 5.9408,
+          "RMSE": 8.8676,
+          "WAPE": 75.86,
+          "MASE": 1.1599,
+          "R2": -0.1652
+        },
+        "BiLSTM": {
+          "MAE": 5.6659,
+          "RMSE": 8.3798,
+          "WAPE": 72.35,
+          "MASE": 1.1062,
+          "R2": -0.0405
+        },
+        "Blending": {
+          "MAE": 5.7313,
+          "RMSE": 8.5397,
+          "WAPE": 73.19,
+          "MASE": 1.119,
+          "R2": -0.0806
+        }
+      },
+      "test_block_mae": {
+        "MediaHistorica": [
+          6.5259,
+          7.3936,
+          5.6067,
+          3.9348
+        ],
+        "Naive": [
+          9.0385,
+          10.0096,
+          7.9383,
+          4.8462
+        ],
+        "NaiveEstacional7": [
+          9.0769,
+          9.9519,
+          8.0577,
+          5.0673
+        ],
+        "MediaMovil7": [
+          6.9931,
+          7.3379,
+          5.9069,
+          4.1639
+        ],
+        "RandomForest": [
+          6.5123,
+          7.1639,
+          5.8028,
+          3.7713
+        ],
+        "XGBoost": [
+          6.7012,
+          7.5908,
+          6.0245,
+          3.4469
+        ],
+        "BiLSTM": [
+          6.354,
+          7.0741,
+          5.6514,
+          3.5841
+        ],
+        "Blending": [
+          6.4723,
+          7.2222,
+          5.746,
+          3.4847
+        ]
+      },
+      "next_forecast": {
+        "first_date": "2019-10-09",
+        "MediaHistorica": 4.96,
+        "Naive": 2.0,
+        "NaiveEstacional7": 0.0,
+        "MediaMovil7": 2.857,
+        "RandomForest": 6.11,
+        "XGBoost": 4.348,
+        "BiLSTM": 5.855,
+        "Blending": 5.252
+      },
+      "lead_time_horizon": {
+        "horizon_days": 3,
+        "split": {
+          "train": [
+            "2014-01-30",
+            "2017-08-18"
+          ],
+          "val": [
+            "2017-08-19",
+            "2018-08-18"
+          ],
+          "test": [
+            "2018-08-19",
+            "2019-10-08"
+          ],
+          "n_train": 1295,
+          "n_val": 363,
+          "n_test": 414
+        },
+        "naive_mae_train": 13.2409,
+        "xgboost_tweedie": false,
+        "selected_model": "Blending",
+        "selected_ml_model": "Blending",
+        "best_baseline_in_validation": "MediaMovil7",
+        "test_blocks_won_vs_best_baseline": 3,
+        "blending_weights": {
+          "RandomForest": 0.5,
+          "XGBoost": 0.0,
+          "BiLSTM": 0.5
+        },
+        "bilstm": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "best_epochs": [
+            1,
+            1,
+            1
+          ],
+          "test_mae_by_seed": [
+            12.2566,
+            10.98,
+            11.9757
+          ]
+        },
+        "validation": {
+          "MediaHistorica": {
+            "MAE": 9.5727,
+            "RMSE": 12.6735,
+            "WAPE": 53.51,
+            "MASE": 0.723,
+            "R2": -0.1023
+          },
+          "Naive": {
+            "MAE": 15.4284,
+            "RMSE": 21.8008,
+            "WAPE": 86.24,
+            "MASE": 1.1652,
+            "R2": -2.2618
+          },
+          "NaiveEstacional7": {
+            "MAE": 11.0826,
+            "RMSE": 14.5086,
+            "WAPE": 61.95,
+            "MASE": 0.837,
+            "R2": -0.4446
+          },
+          "MediaMovil7": {
+            "MAE": 9.5514,
+            "RMSE": 12.6364,
+            "WAPE": 53.39,
+            "MASE": 0.7214,
+            "R2": -0.0959
+          },
+          "RandomForest": {
+            "MAE": 8.1538,
+            "RMSE": 10.712,
+            "WAPE": 45.58,
+            "MASE": 0.6158,
+            "R2": 0.2125
+          },
+          "XGBoost": {
+            "MAE": 8.3939,
+            "RMSE": 11.2394,
+            "WAPE": 46.92,
+            "MASE": 0.6339,
+            "R2": 0.1331
+          },
+          "BiLSTM": {
+            "MAE": 8.1793,
+            "RMSE": 10.9585,
+            "WAPE": 45.72,
+            "MASE": 0.6177,
+            "R2": 0.1758
+          },
+          "Blending": {
+            "MAE": 8.0368,
+            "RMSE": 10.6682,
+            "WAPE": 44.93,
+            "MASE": 0.607,
+            "R2": 0.2189
+          }
+        },
+        "test": {
+          "MediaHistorica": {
+            "MAE": 13.2421,
+            "RMSE": 17.8336,
+            "WAPE": 56.35,
+            "MASE": 1.0001,
+            "R2": -0.305
+          },
+          "Naive": {
+            "MAE": 19.567,
+            "RMSE": 26.5548,
+            "WAPE": 83.26,
+            "MASE": 1.4778,
+            "R2": -1.8934
+          },
+          "NaiveEstacional7": {
+            "MAE": 14.4064,
+            "RMSE": 18.9117,
+            "WAPE": 61.3,
+            "MASE": 1.088,
+            "R2": -0.4675
+          },
+          "MediaMovil7": {
+            "MAE": 12.338,
+            "RMSE": 15.8967,
+            "WAPE": 52.5,
+            "MASE": 0.9318,
+            "R2": -0.0369
+          },
+          "RandomForest": {
+            "MAE": 12.6195,
+            "RMSE": 17.1607,
+            "WAPE": 53.7,
+            "MASE": 0.9531,
+            "R2": -0.2083
+          },
+          "XGBoost": {
+            "MAE": 12.8963,
+            "RMSE": 17.3961,
+            "WAPE": 54.88,
+            "MASE": 0.974,
+            "R2": -0.2417
+          },
+          "BiLSTM": {
+            "MAE": 11.5638,
+            "RMSE": 15.7279,
+            "WAPE": 49.21,
+            "MASE": 0.8733,
+            "R2": -0.015
+          },
+          "Blending": {
+            "MAE": 11.9252,
+            "RMSE": 16.294,
+            "WAPE": 50.74,
+            "MASE": 0.9006,
+            "R2": -0.0894
+          }
+        },
+        "test_block_mae": {
+          "MediaHistorica": [
+            15.4065,
+            17.5909,
+            11.4178,
+            8.49
+          ],
+          "Naive": [
+            22.1442,
+            22.9519,
+            19.394,
+            13.7201
+          ],
+          "NaiveEstacional7": [
+            16.3942,
+            19.0481,
+            12.9555,
+            9.1634
+          ],
+          "MediaMovil7": [
+            14.1154,
+            15.5797,
+            11.009,
+            8.5994
+          ],
+          "RandomForest": [
+            14.1665,
+            16.8041,
+            11.9856,
+            7.4663
+          ],
+          "XGBoost": [
+            14.752,
+            16.8365,
+            12.3916,
+            7.5488
+          ],
+          "BiLSTM": [
+            13.6064,
+            15.067,
+            9.9358,
+            7.5921
+          ],
+          "Blending": [
+            13.7693,
+            15.747,
+            10.8324,
+            7.297
+          ]
+        },
+        "next_forecast": {
+          "first_date": "2019-10-09",
+          "MediaHistorica": 14.879,
+          "Naive": 6.0,
+          "NaiveEstacional7": 3.0,
+          "MediaMovil7": 8.571,
+          "RandomForest": 20.831,
+          "XGBoost": 17.474,
+          "BiLSTM": 17.935,
+          "Blending": 19.383
+        }
+      }
+    },
+    "N05B": {
+      "horizon_days": 1,
+      "split": {
+        "train": [
+          "2014-01-30",
+          "2017-08-18"
+        ],
+        "val": [
+          "2017-08-19",
+          "2018-08-18"
+        ],
+        "test": [
+          "2018-08-19",
+          "2019-10-08"
+        ],
+        "n_train": 1297,
+        "n_val": 365,
+        "n_test": 416
+      },
+      "naive_mae_train": 5.3578,
+      "xgboost_tweedie": false,
+      "selected_model": "Blending",
+      "selected_ml_model": "Blending",
+      "best_baseline_in_validation": "MediaHistorica",
+      "test_blocks_won_vs_best_baseline": 4,
+      "blending_weights": {
+        "RandomForest": 0.2,
+        "XGBoost": 0.0,
+        "BiLSTM": 0.8
+      },
+      "bilstm": {
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "best_epochs": [
+          1,
+          1,
+          1
+        ],
+        "test_mae_by_seed": [
+          3.2676,
+          3.1755,
+          3.2616
+        ]
+      },
+      "validation": {
+        "MediaHistorica": {
+          "MAE": 3.6735,
+          "RMSE": 4.9189,
+          "WAPE": 43.42,
+          "MASE": 0.6856,
+          "R2": -0.012
+        },
+        "Naive": {
+          "MAE": 4.5945,
+          "RMSE": 6.0904,
+          "WAPE": 54.31,
+          "MASE": 0.8575,
+          "R2": -0.5515
+        },
+        "NaiveEstacional7": {
+          "MAE": 4.8822,
+          "RMSE": 6.4621,
+          "WAPE": 57.71,
+          "MASE": 0.9112,
+          "R2": -0.7466
+        },
+        "MediaMovil7": {
+          "MAE": 3.8,
+          "RMSE": 4.9552,
+          "WAPE": 44.92,
+          "MASE": 0.7092,
+          "R2": -0.027
+        },
+        "RandomForest": {
+          "MAE": 3.677,
+          "RMSE": 4.7627,
+          "WAPE": 43.46,
+          "MASE": 0.6863,
+          "R2": 0.0513
+        },
+        "XGBoost": {
+          "MAE": 3.6933,
+          "RMSE": 4.8553,
+          "WAPE": 43.65,
+          "MASE": 0.6893,
+          "R2": 0.014
+        },
+        "BiLSTM": {
+          "MAE": 3.5647,
+          "RMSE": 4.716,
+          "WAPE": 42.13,
+          "MASE": 0.6653,
+          "R2": 0.0698
+        },
+        "Blending": {
+          "MAE": 3.5619,
+          "RMSE": 4.7011,
+          "WAPE": 42.1,
+          "MASE": 0.6648,
+          "R2": 0.0756
+        }
+      },
+      "test": {
+        "MediaHistorica": {
+          "MAE": 3.3787,
+          "RMSE": 4.2129,
+          "WAPE": 39.57,
+          "MASE": 0.6306,
+          "R2": -0.0066
+        },
+        "Naive": {
+          "MAE": 4.3226,
+          "RMSE": 5.6156,
+          "WAPE": 50.63,
+          "MASE": 0.8068,
+          "R2": -0.7885
+        },
+        "NaiveEstacional7": {
+          "MAE": 4.4577,
+          "RMSE": 5.6886,
+          "WAPE": 52.21,
+          "MASE": 0.832,
+          "R2": -0.8353
+        },
+        "MediaMovil7": {
+          "MAE": 3.5111,
+          "RMSE": 4.3916,
+          "WAPE": 41.12,
+          "MASE": 0.6553,
+          "R2": -0.0938
+        },
+        "RandomForest": {
+          "MAE": 3.2899,
+          "RMSE": 4.2012,
+          "WAPE": 38.53,
+          "MASE": 0.614,
+          "R2": -0.001
+        },
+        "XGBoost": {
+          "MAE": 3.2324,
+          "RMSE": 4.1459,
+          "WAPE": 37.86,
+          "MASE": 0.6033,
+          "R2": 0.0252
+        },
+        "BiLSTM": {
+          "MAE": 3.1962,
+          "RMSE": 4.0423,
+          "WAPE": 37.43,
+          "MASE": 0.5965,
+          "R2": 0.0733
+        },
+        "Blending": {
+          "MAE": 3.1953,
+          "RMSE": 4.0458,
+          "WAPE": 37.42,
+          "MASE": 0.5964,
+          "R2": 0.0717
+        }
+      },
+      "test_block_mae": {
+        "MediaHistorica": [
+          3.234,
+          3.5591,
+          3.4681,
+          3.2535
+        ],
+        "Naive": [
+          3.9846,
+          4.9558,
+          4.5942,
+          3.7558
+        ],
+        "NaiveEstacional7": [
+          4.4615,
+          5.2865,
+          4.2481,
+          3.8346
+        ],
+        "MediaMovil7": [
+          3.5115,
+          3.7772,
+          3.5448,
+          3.211
+        ],
+        "RandomForest": [
+          3.3027,
+          3.8143,
+          3.2199,
+          2.8227
+        ],
+        "XGBoost": [
+          3.293,
+          3.6321,
+          3.1723,
+          2.8321
+        ],
+        "BiLSTM": [
+          3.1722,
+          3.5192,
+          3.2845,
+          2.8088
+        ],
+        "Blending": [
+          3.1914,
+          3.5367,
+          3.2567,
+          2.7965
+        ]
+      },
+      "next_forecast": {
+        "first_date": "2019-10-09",
+        "MediaHistorica": 8.878,
+        "Naive": 20.0,
+        "NaiveEstacional7": 9.0,
+        "MediaMovil7": 10.143,
+        "RandomForest": 10.488,
+        "XGBoost": 10.837,
+        "BiLSTM": 10.07,
+        "Blending": 10.153
+      },
+      "lead_time_horizon": {
+        "horizon_days": 4,
+        "split": {
+          "train": [
+            "2014-01-30",
+            "2017-08-18"
+          ],
+          "val": [
+            "2017-08-19",
+            "2018-08-18"
+          ],
+          "test": [
+            "2018-08-19",
+            "2019-10-08"
+          ],
+          "n_train": 1294,
+          "n_val": 362,
+          "n_test": 413
+        },
+        "naive_mae_train": 17.9977,
+        "xgboost_tweedie": false,
+        "selected_model": "Blending",
+        "selected_ml_model": "Blending",
+        "best_baseline_in_validation": "MediaHistorica",
+        "test_blocks_won_vs_best_baseline": 3,
+        "blending_weights": {
+          "RandomForest": 0.4,
+          "XGBoost": 0.0,
+          "BiLSTM": 0.6
+        },
+        "bilstm": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "best_epochs": [
+            1,
+            1,
+            1
+          ],
+          "test_mae_by_seed": [
+            7.186,
+            7.1176,
+            7.1391
+          ]
+        },
+        "validation": {
+          "MediaHistorica": {
+            "MAE": 9.2985,
+            "RMSE": 12.2857,
+            "WAPE": 27.42,
+            "MASE": 0.5166,
+            "R2": -0.0294
+          },
+          "Naive": {
+            "MAE": 15.8315,
+            "RMSE": 20.7957,
+            "WAPE": 46.69,
+            "MASE": 0.8796,
+            "R2": -1.9493
+          },
+          "NaiveEstacional7": {
+            "MAE": 11.2762,
+            "RMSE": 15.3725,
+            "WAPE": 33.25,
+            "MASE": 0.6265,
+            "R2": -0.6116
+          },
+          "MediaMovil7": {
+            "MAE": 10.0943,
+            "RMSE": 13.4367,
+            "WAPE": 29.77,
+            "MASE": 0.5609,
+            "R2": -0.2313
+          },
+          "RandomForest": {
+            "MAE": 9.2843,
+            "RMSE": 12.3333,
+            "WAPE": 27.38,
+            "MASE": 0.5159,
+            "R2": -0.0374
+          },
+          "XGBoost": {
+            "MAE": 9.4039,
+            "RMSE": 12.6466,
+            "WAPE": 27.73,
+            "MASE": 0.5225,
+            "R2": -0.0908
+          },
+          "BiLSTM": {
+            "MAE": 9.1661,
+            "RMSE": 12.2831,
+            "WAPE": 27.03,
+            "MASE": 0.5093,
+            "R2": -0.0289
+          },
+          "Blending": {
+            "MAE": 9.0248,
+            "RMSE": 12.1099,
+            "WAPE": 26.61,
+            "MASE": 0.5014,
+            "R2": -0.0001
+          }
+        },
+        "test": {
+          "MediaHistorica": {
+            "MAE": 7.2363,
+            "RMSE": 9.0831,
+            "WAPE": 21.19,
+            "MASE": 0.4021,
+            "R2": -0.0232
+          },
+          "Naive": {
+            "MAE": 14.9099,
+            "RMSE": 18.6623,
+            "WAPE": 43.67,
+            "MASE": 0.8284,
+            "R2": -3.3194
+          },
+          "NaiveEstacional7": {
+            "MAE": 9.8852,
+            "RMSE": 12.5051,
+            "WAPE": 28.95,
+            "MASE": 0.5492,
+            "R2": -0.9394
+          },
+          "MediaMovil7": {
+            "MAE": 8.7399,
+            "RMSE": 11.0329,
+            "WAPE": 25.6,
+            "MASE": 0.4856,
+            "R2": -0.5096
+          },
+          "RandomForest": {
+            "MAE": 7.6768,
+            "RMSE": 9.8093,
+            "WAPE": 22.48,
+            "MASE": 0.4265,
+            "R2": -0.1934
+          },
+          "XGBoost": {
+            "MAE": 7.4761,
+            "RMSE": 9.5546,
+            "WAPE": 21.89,
+            "MASE": 0.4154,
+            "R2": -0.1322
+          },
+          "BiLSTM": {
+            "MAE": 7.0398,
+            "RMSE": 8.9254,
+            "WAPE": 20.62,
+            "MASE": 0.3912,
+            "R2": 0.012
+          },
+          "Blending": {
+            "MAE": 7.0896,
+            "RMSE": 9.0355,
+            "WAPE": 20.76,
+            "MASE": 0.3939,
+            "R2": -0.0125
+          }
+        },
+        "test_block_mae": {
+          "MediaHistorica": [
+            6.9079,
+            7.6294,
+            7.0471,
+            7.364
+          ],
+          "Naive": [
+            14.2673,
+            16.3165,
+            15.3709,
+            13.6913
+          ],
+          "NaiveEstacional7": [
+            11.1192,
+            11.0447,
+            8.6214,
+            8.7437
+          ],
+          "MediaMovil7": [
+            9.5596,
+            9.8965,
+            7.4918,
+            8.0036
+          ],
+          "RandomForest": [
+            7.0205,
+            8.6899,
+            7.7106,
+            7.2923
+          ],
+          "XGBoost": [
+            6.5598,
+            8.5739,
+            7.82,
+            6.9594
+          ],
+          "BiLSTM": [
+            6.9312,
+            7.9725,
+            7.0763,
+            6.1805
+          ],
+          "Blending": [
+            6.689,
+            8.1644,
+            6.9686,
+            6.5403
+          ]
+        },
+        "next_forecast": {
+          "first_date": "2019-10-09",
+          "MediaHistorica": 35.514,
+          "Naive": 80.0,
+          "NaiveEstacional7": 39.0,
+          "MediaMovil7": 40.571,
+          "RandomForest": 38.378,
+          "XGBoost": 41.16,
+          "BiLSTM": 40.088,
+          "Blending": 39.404
+        }
+      }
+    }
+  }
+}
